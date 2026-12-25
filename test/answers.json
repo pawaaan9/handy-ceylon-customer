@@ -1,0 +1,5269 @@
+{
+ "nimal": {
+  "session": {
+   "user": {
+    "uid": "J0jsQ0TrCGcEraA9M3P7fbWn1CIr",
+    "email": "nimal@example.com",
+    "emailVerified": true,
+    "role": "customer",
+    "displayName": "Nimal Perera",
+    "phoneNumber": "+94771000001",
+    "photoURL": null
+   },
+   "applicationStatus": null,
+   "unread": 47,
+   "language": "en",
+   "refreshToken": false
+  },
+  "screens": {
+   "catalogue": {
+    "categories": [
+     {
+      "id": "plumbing",
+      "name": "Plumbing",
+      "description": "Leaks, blocked drains, taps, water pumps and tank fittings.",
+      "icon": "droplets",
+      "imageURL": null,
+      "keywords": [
+       "pipe",
+       "leak",
+       "drain",
+       "tap",
+       "water",
+       "pump",
+       "toilet"
+      ],
+      "subcategories": [
+       {
+        "id": "repairs",
+        "name": "Repairs"
+       },
+       {
+        "id": "installations",
+        "name": "Installations"
+       }
+      ]
+     },
+     {
+      "id": "electrical",
+      "name": "Electrical",
+      "description": "Wiring faults, breakers, sockets, lighting and distribution boards.",
+      "icon": "plug-zap",
+      "imageURL": null,
+      "keywords": [
+       "wiring",
+       "power",
+       "breaker",
+       "switch",
+       "socket",
+       "light",
+       "fan"
+      ],
+      "subcategories": [
+       {
+        "id": "repairs",
+        "name": "Repairs"
+       },
+       {
+        "id": "installations",
+        "name": "Installations"
+       }
+      ]
+     },
+     {
+      "id": "air-conditioning",
+      "name": "Air Conditioning",
+      "description": "AC servicing, gas refills, installation and repairs.",
+      "icon": "air-vent",
+      "imageURL": null,
+      "keywords": [
+       "ac",
+       "aircon",
+       "inverter",
+       "cooling",
+       "gas",
+       "split"
+      ],
+      "subcategories": [
+       {
+        "id": "servicing",
+        "name": "Servicing"
+       },
+       {
+        "id": "repairs",
+        "name": "Repairs"
+       },
+       {
+        "id": "installations",
+        "name": "Installations"
+       }
+      ]
+     },
+     {
+      "id": "cleaning",
+      "name": "Cleaning",
+      "description": "Deep cleaning, move-in and move-out cleaning, sofas and carpets.",
+      "icon": "sparkles",
+      "imageURL": null,
+      "keywords": [
+       "deep clean",
+       "sofa",
+       "carpet",
+       "house",
+       "move"
+      ],
+      "subcategories": [
+       {
+        "id": "home-cleaning",
+        "name": "Home cleaning"
+       },
+       {
+        "id": "upholstery",
+        "name": "Upholstery and carpets"
+       }
+      ]
+     },
+     {
+      "id": "painting",
+      "name": "Painting",
+      "description": "Interior and exterior painting, damp treatment and touch-ups.",
+      "icon": "paint-roller",
+      "imageURL": null,
+      "keywords": [
+       "paint",
+       "wall",
+       "damp",
+       "waterproof",
+       "colour"
+      ],
+      "subcategories": []
+     },
+     {
+      "id": "carpentry",
+      "name": "Carpentry",
+      "description": "Doors, cupboards, furniture repairs and fittings.",
+      "icon": "hammer",
+      "imageURL": null,
+      "keywords": [
+       "wood",
+       "door",
+       "cupboard",
+       "furniture",
+       "pantry",
+       "termite"
+      ],
+      "subcategories": []
+     },
+     {
+      "id": "appliance-repair",
+      "name": "Appliance Repair",
+      "description": "Washing machines, refrigerators, ovens and water heaters.",
+      "icon": "washing-machine",
+      "imageURL": null,
+      "keywords": [
+       "fridge",
+       "washing machine",
+       "oven",
+       "geyser",
+       "heater",
+       "microwave"
+      ],
+      "subcategories": []
+     },
+     {
+      "id": "gardening",
+      "name": "Gardening",
+      "description": "Lawn care, hedge trimming, tree pruning and garden clean-ups.",
+      "icon": "trees",
+      "imageURL": null,
+      "keywords": [
+       "garden",
+       "lawn",
+       "grass",
+       "tree",
+       "hedge",
+       "landscaping"
+      ],
+      "subcategories": []
+     },
+     {
+      "id": "masonry-tiling",
+      "name": "Masonry & Tiling",
+      "description": "Tiling, plastering, small renovations and roof leaks.",
+      "icon": "brick-wall",
+      "imageURL": null,
+      "keywords": [
+       "tile",
+       "plaster",
+       "cement",
+       "roof",
+       "renovation"
+      ],
+      "subcategories": []
+     }
+    ],
+    "services": [
+     {
+      "id": "ac-general-service",
+      "categoryId": "air-conditioning",
+      "subcategoryId": "servicing",
+      "name": "AC general service",
+      "description": "Clean filters, coils and drain lines for split units.",
+      "requirements": []
+     },
+     {
+      "id": "carpentry-door-repair",
+      "categoryId": "carpentry",
+      "subcategoryId": null,
+      "name": "Door and window repair",
+      "description": "Fix hinges, locks, frames and sticking doors.",
+      "requirements": []
+     },
+     {
+      "id": "electrical-fault-finding",
+      "categoryId": "electrical",
+      "subcategoryId": "repairs",
+      "name": "Electrical fault finding",
+      "description": "Diagnose tripping breakers, power loss and faulty circuits.",
+      "requirements": []
+     },
+     {
+      "id": "masonry-tiling",
+      "categoryId": "masonry-tiling",
+      "subcategoryId": null,
+      "name": "Floor and wall tiling",
+      "description": "Lay new tiles or replace cracked ones.",
+      "requirements": []
+     },
+     {
+      "id": "cleaning-deep-clean",
+      "categoryId": "cleaning",
+      "subcategoryId": "home-cleaning",
+      "name": "Home deep cleaning",
+      "description": "Thorough cleaning of kitchens, bathrooms and living areas.",
+      "requirements": []
+     },
+     {
+      "id": "painting-interior",
+      "categoryId": "painting",
+      "subcategoryId": null,
+      "name": "Interior painting",
+      "description": "Paint rooms, ceilings and doors with surface preparation.",
+      "requirements": []
+     },
+     {
+      "id": "gardening-lawn-care",
+      "categoryId": "gardening",
+      "subcategoryId": null,
+      "name": "Lawn mowing and care",
+      "description": "Cut, edge and maintain lawns.",
+      "requirements": []
+     },
+     {
+      "id": "plumbing-leak-repair",
+      "categoryId": "plumbing",
+      "subcategoryId": "repairs",
+      "name": "Leak detection and repair",
+      "description": "Find and fix leaking pipes, joints and concealed lines.",
+      "requirements": []
+     },
+     {
+      "id": "appliance-washing-machine",
+      "categoryId": "appliance-repair",
+      "subcategoryId": null,
+      "name": "Washing machine repair",
+      "description": "Repair front- and top-loading washing machines.",
+      "requirements": []
+     },
+     {
+      "id": "plumbing-drain-unblocking",
+      "categoryId": "plumbing",
+      "subcategoryId": "repairs",
+      "name": "Blocked drain clearing",
+      "description": "Clear blocked sinks, floor drains and toilet lines.",
+      "requirements": []
+     },
+     {
+      "id": "carpentry-cupboards",
+      "categoryId": "carpentry",
+      "subcategoryId": null,
+      "name": "Cupboard and pantry work",
+      "description": "Build, repair or modify cupboards and pantry units.",
+      "requirements": []
+     },
+     {
+      "id": "painting-exterior",
+      "categoryId": "painting",
+      "subcategoryId": null,
+      "name": "Exterior painting",
+      "description": "Weather-resistant painting for outer walls and gates.",
+      "requirements": []
+     },
+     {
+      "id": "ac-gas-refill",
+      "categoryId": "air-conditioning",
+      "subcategoryId": "repairs",
+      "name": "Gas refill and leak repair",
+      "description": "Find refrigerant leaks and recharge the system.",
+      "requirements": []
+     },
+     {
+      "id": "cleaning-move-in-out",
+      "categoryId": "cleaning",
+      "subcategoryId": "home-cleaning",
+      "name": "Move-in and move-out cleaning",
+      "description": "Full clean of an empty house or apartment.",
+      "requirements": []
+     },
+     {
+      "id": "masonry-plastering",
+      "categoryId": "masonry-tiling",
+      "subcategoryId": null,
+      "name": "Plastering and wall repair",
+      "description": "Repair cracks and re-plaster damaged walls.",
+      "requirements": []
+     },
+     {
+      "id": "appliance-refrigerator",
+      "categoryId": "appliance-repair",
+      "subcategoryId": null,
+      "name": "Refrigerator repair",
+      "description": "Fix cooling, compressor and thermostat problems.",
+      "requirements": []
+     },
+     {
+      "id": "electrical-socket-switch",
+      "categoryId": "electrical",
+      "subcategoryId": "installations",
+      "name": "Socket and switch installation",
+      "description": "Add or replace sockets, switches and plug points.",
+      "requirements": []
+     },
+     {
+      "id": "gardening-tree-pruning",
+      "categoryId": "gardening",
+      "subcategoryId": null,
+      "name": "Tree and hedge trimming",
+      "description": "Prune trees and shape hedges safely.",
+      "requirements": []
+     },
+     {
+      "id": "ac-repair",
+      "categoryId": "air-conditioning",
+      "subcategoryId": "repairs",
+      "name": "AC repair",
+      "description": "Fix cooling, noise, water leaks and PCB faults.",
+      "requirements": []
+     },
+     {
+      "id": "painting-damp-treatment",
+      "categoryId": "painting",
+      "subcategoryId": null,
+      "name": "Damp and waterproofing treatment",
+      "description": "Treat damp walls and apply waterproof coatings.",
+      "requirements": []
+     },
+     {
+      "id": "carpentry-furniture-repair",
+      "categoryId": "carpentry",
+      "subcategoryId": null,
+      "name": "Furniture repair",
+      "description": "Repair chairs, tables, beds and wooden fittings.",
+      "requirements": []
+     },
+     {
+      "id": "gardening-clean-up",
+      "categoryId": "gardening",
+      "subcategoryId": null,
+      "name": "Garden clean-up",
+      "description": "Clear overgrowth, leaves and garden waste.",
+      "requirements": []
+     },
+     {
+      "id": "electrical-lighting",
+      "categoryId": "electrical",
+      "subcategoryId": "installations",
+      "name": "Lighting and fan installation",
+      "description": "Install ceiling fans, light fittings and outdoor lights.",
+      "requirements": []
+     },
+     {
+      "id": "masonry-roof-leak",
+      "categoryId": "masonry-tiling",
+      "subcategoryId": null,
+      "name": "Roof leak repair",
+      "description": "Fix leaking roofs, gutters and flashing.",
+      "requirements": []
+     },
+     {
+      "id": "cleaning-sofa",
+      "categoryId": "cleaning",
+      "subcategoryId": "upholstery",
+      "name": "Sofa and upholstery cleaning",
+      "description": "Shampoo and vacuum fabric sofas and chairs.",
+      "requirements": []
+     },
+     {
+      "id": "plumbing-tap-installation",
+      "categoryId": "plumbing",
+      "subcategoryId": "installations",
+      "name": "Tap and mixer installation",
+      "description": "Install or replace taps, mixers and shower sets.",
+      "requirements": []
+     },
+     {
+      "id": "appliance-water-heater",
+      "categoryId": "appliance-repair",
+      "subcategoryId": null,
+      "name": "Water heater repair",
+      "description": "Repair or replace geysers and instant heaters.",
+      "requirements": []
+     },
+     {
+      "id": "ac-installation",
+      "categoryId": "air-conditioning",
+      "subcategoryId": "installations",
+      "name": "AC installation",
+      "description": "Install or relocate split and inverter units.",
+      "requirements": []
+     },
+     {
+      "id": "cleaning-carpet",
+      "categoryId": "cleaning",
+      "subcategoryId": "upholstery",
+      "name": "Carpet and rug cleaning",
+      "description": "Deep clean carpets, rugs and mattresses.",
+      "requirements": []
+     },
+     {
+      "id": "electrical-db-board",
+      "categoryId": "electrical",
+      "subcategoryId": "repairs",
+      "name": "Distribution board repair",
+      "description": "Repair or upgrade DB boards, breakers and RCDs.",
+      "requirements": []
+     },
+     {
+      "id": "plumbing-water-pump",
+      "categoryId": "plumbing",
+      "subcategoryId": "installations",
+      "name": "Water pump installation and repair",
+      "description": "Install, service or repair domestic water pumps.",
+      "requirements": []
+     },
+     {
+      "id": "plumbing-water-tank",
+      "categoryId": "plumbing",
+      "subcategoryId": "installations",
+      "name": "Water tank installation",
+      "description": "Fit overhead tanks, float valves and connecting lines.",
+      "requirements": []
+     }
+    ]
+   },
+   "customer/home": {
+    "requests": [
+     {
+      "id": "85psjYTifJCP6pm9_cj3cZth",
+      "mode": "quote_visit",
+      "status": "assigned",
+      "title": "Leak under the wash basin",
+      "categoryName": "Plumbing",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "urgency": "normal",
+      "preferredSchedule": {
+       "kind": "scheduled",
+       "date": "2026-12-27",
+       "timeSlot": "morning"
+      },
+      "attachmentCount": 0,
+      "bookingId": "TkANmDUPQXkvM2JwZnzV",
+      "bookingStatus": "completion_disputed",
+      "createdAt": "2026-12-25T14:29:06.104Z"
+     },
+     {
+      "id": "pScfNM6QtzPs35zd0PVhiIe_",
+      "mode": "quote_visit",
+      "status": "assigned",
+      "title": "Water tank overflows at night",
+      "categoryName": "Plumbing",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "urgency": "normal",
+      "preferredSchedule": {
+       "kind": "scheduled",
+       "date": "2026-12-27",
+       "timeSlot": "morning"
+      },
+      "attachmentCount": 0,
+      "bookingId": "itE6DIit3cAryaXGD0dH",
+      "bookingStatus": "completed",
+      "createdAt": "2026-12-25T14:29:05.866Z"
+     },
+     {
+      "id": "Y04QlUymn3kAYTLIZmU4luYc",
+      "mode": "quote_visit",
+      "status": "assigned",
+      "title": "Shower pressure is very low",
+      "categoryName": "Plumbing",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "urgency": "normal",
+      "preferredSchedule": {
+       "kind": "scheduled",
+       "date": "2026-12-27",
+       "timeSlot": "morning"
+      },
+      "attachmentCount": 0,
+      "bookingId": "J9Yjj60LUoQPGdD660Lf",
+      "bookingStatus": "awaiting_customer_approval",
+      "createdAt": "2026-12-25T14:29:05.706Z"
+     },
+     {
+      "id": "pWdNjiKijwsGGCVlEbsdlDft",
+      "mode": "urgent",
+      "status": "assigned",
+      "title": "Pipe burst in the kitchen",
+      "categoryName": "Plumbing",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "urgency": "emergency",
+      "preferredSchedule": {
+       "kind": "asap"
+      },
+      "attachmentCount": 0,
+      "bookingId": "Nen8AbhPYvzWNrXKth96",
+      "bookingStatus": "technician_assigned",
+      "createdAt": "2026-12-25T14:29:05.653Z"
+     },
+     {
+      "id": "pZIB5FS3VIAbeHig9LHVCpmK",
+      "mode": "quote_online",
+      "status": "open",
+      "title": "New sink pipes for the kitchen",
+      "categoryName": "Plumbing",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "urgency": "normal",
+      "preferredSchedule": {
+       "kind": "flexible"
+      },
+      "attachmentCount": 2,
+      "bookingId": null,
+      "bookingStatus": null,
+      "createdAt": "2026-12-25T14:29:05.571Z"
+     },
+     {
+      "id": "pSoS2lWEICHkMTEXOPDZadVw",
+      "mode": "quote_visit",
+      "status": "open",
+      "title": "Two bathroom taps are dripping",
+      "categoryName": "Plumbing",
+      "serviceName": "Tap and mixer installation",
+      "city": "Kandy",
+      "district": "Kandy",
+      "urgency": "normal",
+      "preferredSchedule": {
+       "kind": "scheduled",
+       "date": "2026-12-27",
+       "timeSlot": "morning"
+      },
+      "attachmentCount": 1,
+      "bookingId": null,
+      "bookingStatus": null,
+      "createdAt": "2026-12-25T14:29:05.427Z"
+     },
+     {
+      "id": "X_6dbLGSi390PDimxHPrV1ih",
+      "mode": "quote_visit",
+      "status": "assigned",
+      "title": "Water pump keeps switching off",
+      "categoryName": "Plumbing",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "urgency": "normal",
+      "preferredSchedule": {
+       "kind": "scheduled",
+       "date": "2026-12-27",
+       "timeSlot": "morning"
+      },
+      "attachmentCount": 0,
+      "bookingId": "Cv461OfgY6rq4acEEjTM",
+      "bookingStatus": "completed",
+      "createdAt": "2026-12-25T14:29:05.016Z"
+     }
+    ],
+    "jobs": [
+     {
+      "id": "TkANmDUPQXkvM2JwZnzV",
+      "requestId": "85psjYTifJCP6pm9_cj3cZth",
+      "mode": "quote_visit",
+      "status": "completion_disputed",
+      "title": "Leak under the wash basin",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "inspectionFeeLkr": 1500,
+      "agreedTotalLkr": 8500,
+      "createdAt": "2026-12-25T14:29:06.157Z",
+      "updatedAt": "2026-12-25T14:46:30.779Z",
+      "stage": {
+       "index": 6,
+       "count": 8,
+       "label": "Customer check",
+       "next": "You reported a problem. The technician can put it right and ask you again; Handy Ceylon can step in."
+      }
+     },
+     {
+      "id": "J9Yjj60LUoQPGdD660Lf",
+      "requestId": "Y04QlUymn3kAYTLIZmU4luYc",
+      "mode": "quote_visit",
+      "status": "awaiting_customer_approval",
+      "title": "Shower pressure is very low",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "inspectionFeeLkr": 1000,
+      "agreedTotalLkr": null,
+      "createdAt": "2026-12-25T14:29:05.763Z",
+      "updatedAt": "2026-12-25T14:29:05.834Z",
+      "stage": {
+       "index": 3,
+       "count": 8,
+       "label": "Final quotation",
+       "next": "Review the quotation. Paid work starts only after you approve it."
+      }
+     },
+     {
+      "id": "Nen8AbhPYvzWNrXKth96",
+      "requestId": "pWdNjiKijwsGGCVlEbsdlDft",
+      "mode": "urgent",
+      "status": "technician_assigned",
+      "title": "Pipe burst in the kitchen",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "inspectionFeeLkr": 2000,
+      "agreedTotalLkr": null,
+      "createdAt": "2026-12-25T14:29:05.677Z",
+      "updatedAt": "2026-12-25T14:29:05.677Z",
+      "stage": {
+       "index": 0,
+       "count": 9,
+       "label": "Technician assigned",
+       "next": "Check the inspection fee and arrival time below, then confirm the visit."
+      }
+     }
+    ],
+    "unread": 47,
+    "defaultAddress": {
+     "id": "b1yjVdhep7XvPLZZ9hU5",
+     "label": "Home",
+     "recipientName": "Nimal Perera",
+     "contactNumber": "+94771000001",
+     "houseOrBuilding": "No. 12",
+     "street": "Temple Road",
+     "city": "Kandy",
+     "district": "Kandy",
+     "postalCode": "20000",
+     "directions": "Blue gate, after the bakery",
+     "location": null,
+     "isDefault": true
+    },
+    "applicationStatus": null
+   },
+   "customer/addresses": [
+    {
+     "id": "b1yjVdhep7XvPLZZ9hU5",
+     "label": "Home",
+     "recipientName": "Nimal Perera",
+     "contactNumber": "+94771000001",
+     "houseOrBuilding": "No. 12",
+     "street": "Temple Road",
+     "city": "Kandy",
+     "district": "Kandy",
+     "postalCode": "20000",
+     "directions": "Blue gate, after the bakery",
+     "location": null,
+     "isDefault": true
+    },
+    {
+     "id": "DvkHAB7ELjNBSNj1FraR",
+     "label": "Office",
+     "recipientName": "Nimal Perera",
+     "contactNumber": "+94771000001",
+     "houseOrBuilding": "4th Floor, Lake House",
+     "street": "Dalada Veediya",
+     "city": "Kandy",
+     "district": "Kandy",
+     "postalCode": "20000",
+     "directions": null,
+     "location": null,
+     "isDefault": false
+    }
+   ],
+   "customer/requests": {
+    "items": [
+     {
+      "id": "85psjYTifJCP6pm9_cj3cZth",
+      "mode": "quote_visit",
+      "status": "assigned",
+      "title": "Leak under the wash basin",
+      "categoryName": "Plumbing",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "urgency": "normal",
+      "preferredSchedule": {
+       "kind": "scheduled",
+       "date": "2026-12-27",
+       "timeSlot": "morning"
+      },
+      "attachmentCount": 0,
+      "bookingId": "TkANmDUPQXkvM2JwZnzV",
+      "bookingStatus": "completion_disputed",
+      "createdAt": "2026-12-25T14:29:06.104Z"
+     },
+     {
+      "id": "pScfNM6QtzPs35zd0PVhiIe_",
+      "mode": "quote_visit",
+      "status": "assigned",
+      "title": "Water tank overflows at night",
+      "categoryName": "Plumbing",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "urgency": "normal",
+      "preferredSchedule": {
+       "kind": "scheduled",
+       "date": "2026-12-27",
+       "timeSlot": "morning"
+      },
+      "attachmentCount": 0,
+      "bookingId": "itE6DIit3cAryaXGD0dH",
+      "bookingStatus": "completed",
+      "createdAt": "2026-12-25T14:29:05.866Z"
+     },
+     {
+      "id": "Y04QlUymn3kAYTLIZmU4luYc",
+      "mode": "quote_visit",
+      "status": "assigned",
+      "title": "Shower pressure is very low",
+      "categoryName": "Plumbing",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "urgency": "normal",
+      "preferredSchedule": {
+       "kind": "scheduled",
+       "date": "2026-12-27",
+       "timeSlot": "morning"
+      },
+      "attachmentCount": 0,
+      "bookingId": "J9Yjj60LUoQPGdD660Lf",
+      "bookingStatus": "awaiting_customer_approval",
+      "createdAt": "2026-12-25T14:29:05.706Z"
+     },
+     {
+      "id": "pWdNjiKijwsGGCVlEbsdlDft",
+      "mode": "urgent",
+      "status": "assigned",
+      "title": "Pipe burst in the kitchen",
+      "categoryName": "Plumbing",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "urgency": "emergency",
+      "preferredSchedule": {
+       "kind": "asap"
+      },
+      "attachmentCount": 0,
+      "bookingId": "Nen8AbhPYvzWNrXKth96",
+      "bookingStatus": "technician_assigned",
+      "createdAt": "2026-12-25T14:29:05.653Z"
+     },
+     {
+      "id": "pZIB5FS3VIAbeHig9LHVCpmK",
+      "mode": "quote_online",
+      "status": "open",
+      "title": "New sink pipes for the kitchen",
+      "categoryName": "Plumbing",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "urgency": "normal",
+      "preferredSchedule": {
+       "kind": "flexible"
+      },
+      "attachmentCount": 2,
+      "bookingId": null,
+      "bookingStatus": null,
+      "createdAt": "2026-12-25T14:29:05.571Z"
+     },
+     {
+      "id": "pSoS2lWEICHkMTEXOPDZadVw",
+      "mode": "quote_visit",
+      "status": "open",
+      "title": "Two bathroom taps are dripping",
+      "categoryName": "Plumbing",
+      "serviceName": "Tap and mixer installation",
+      "city": "Kandy",
+      "district": "Kandy",
+      "urgency": "normal",
+      "preferredSchedule": {
+       "kind": "scheduled",
+       "date": "2026-12-27",
+       "timeSlot": "morning"
+      },
+      "attachmentCount": 1,
+      "bookingId": null,
+      "bookingStatus": null,
+      "createdAt": "2026-12-25T14:29:05.427Z"
+     },
+     {
+      "id": "X_6dbLGSi390PDimxHPrV1ih",
+      "mode": "quote_visit",
+      "status": "assigned",
+      "title": "Water pump keeps switching off",
+      "categoryName": "Plumbing",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "urgency": "normal",
+      "preferredSchedule": {
+       "kind": "scheduled",
+       "date": "2026-12-27",
+       "timeSlot": "morning"
+      },
+      "attachmentCount": 0,
+      "bookingId": "Cv461OfgY6rq4acEEjTM",
+      "bookingStatus": "completed",
+      "createdAt": "2026-12-25T14:29:05.016Z"
+     }
+    ],
+    "nextAfter": null,
+    "partial": false
+   },
+   "customer/bookings": {
+    "items": [
+     {
+      "id": "itE6DIit3cAryaXGD0dH",
+      "requestId": "pScfNM6QtzPs35zd0PVhiIe_",
+      "mode": "quote_visit",
+      "status": "completed",
+      "title": "Water tank overflows at night",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "inspectionFeeLkr": 1200,
+      "agreedTotalLkr": 8200,
+      "createdAt": "2026-12-25T14:29:05.917Z",
+      "updatedAt": "2026-12-25T14:59:54.041Z",
+      "stage": {
+       "index": 7,
+       "count": 8,
+       "label": "Completed",
+       "next": "The job is complete. See Payment below for anything left to pay."
+      }
+     },
+     {
+      "id": "TkANmDUPQXkvM2JwZnzV",
+      "requestId": "85psjYTifJCP6pm9_cj3cZth",
+      "mode": "quote_visit",
+      "status": "completion_disputed",
+      "title": "Leak under the wash basin",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "inspectionFeeLkr": 1500,
+      "agreedTotalLkr": 8500,
+      "createdAt": "2026-12-25T14:29:06.157Z",
+      "updatedAt": "2026-12-25T14:46:30.779Z",
+      "stage": {
+       "index": 6,
+       "count": 8,
+       "label": "Customer check",
+       "next": "You reported a problem. The technician can put it right and ask you again; Handy Ceylon can step in."
+      }
+     },
+     {
+      "id": "o1K92lCOucu44SS3659z",
+      "requestId": "pSoS2lWEICHkMTEXOPDZadVw",
+      "mode": "quote_visit",
+      "status": "cancelled",
+      "title": "Two bathroom taps are dripping",
+      "serviceName": "Tap and mixer installation",
+      "city": "Kandy",
+      "district": "Kandy",
+      "inspectionFeeLkr": 1000,
+      "agreedTotalLkr": null,
+      "createdAt": "2026-12-25T14:41:18.429Z",
+      "updatedAt": "2026-12-25T14:46:27.199Z",
+      "stage": {
+       "index": 0,
+       "count": 8,
+       "label": "Visit booked",
+       "next": "This job was cancelled."
+      }
+     },
+     {
+      "id": "J9Yjj60LUoQPGdD660Lf",
+      "requestId": "Y04QlUymn3kAYTLIZmU4luYc",
+      "mode": "quote_visit",
+      "status": "awaiting_customer_approval",
+      "title": "Shower pressure is very low",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "inspectionFeeLkr": 1000,
+      "agreedTotalLkr": null,
+      "createdAt": "2026-12-25T14:29:05.763Z",
+      "updatedAt": "2026-12-25T14:29:05.834Z",
+      "stage": {
+       "index": 3,
+       "count": 8,
+       "label": "Final quotation",
+       "next": "Review the quotation. Paid work starts only after you approve it."
+      }
+     },
+     {
+      "id": "Nen8AbhPYvzWNrXKth96",
+      "requestId": "pWdNjiKijwsGGCVlEbsdlDft",
+      "mode": "urgent",
+      "status": "technician_assigned",
+      "title": "Pipe burst in the kitchen",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "inspectionFeeLkr": 2000,
+      "agreedTotalLkr": null,
+      "createdAt": "2026-12-25T14:29:05.677Z",
+      "updatedAt": "2026-12-25T14:29:05.677Z",
+      "stage": {
+       "index": 0,
+       "count": 9,
+       "label": "Technician assigned",
+       "next": "Check the inspection fee and arrival time below, then confirm the visit."
+      }
+     },
+     {
+      "id": "Cv461OfgY6rq4acEEjTM",
+      "requestId": "X_6dbLGSi390PDimxHPrV1ih",
+      "mode": "quote_visit",
+      "status": "completed",
+      "title": "Water pump keeps switching off",
+      "serviceName": "Leak detection and repair",
+      "city": "Kandy",
+      "district": "Kandy",
+      "inspectionFeeLkr": 1500,
+      "agreedTotalLkr": 8500,
+      "createdAt": "2026-12-25T14:29:05.064Z",
+      "updatedAt": "2026-12-25T14:29:05.332Z",
+      "stage": {
+       "index": 7,
+       "count": 8,
+       "label": "Completed",
+       "next": "The job is complete. See Payment below for anything left to pay."
+      }
+     }
+    ],
+    "nextAfter": null,
+    "partial": false
+   },
+   "customer/technicians": {
+    "items": [
+     {
+      "uid": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+      "displayName": "Kamal Silva",
+      "photoURL": null,
+      "approvedAt": "2026-12-25T14:29:03.273Z",
+      "bio": "Licensed plumber with eleven years fixing leaks, pumps and water heaters in homes around Kandy.",
+      "yearsOfExperience": 11,
+      "city": "Kandy",
+      "district": "Kandy",
+      "languages": [],
+      "skills": [
+       "PPR pipes",
+       "Water pumps",
+       "Bathroom fittings"
+      ],
+      "categoryIds": [
+       "plumbing",
+       "electrical"
+      ],
+      "servicesByCategory": {
+       "electrical": [
+        "electrical-fault-finding",
+        "electrical-socket-switch",
+        "electrical-lighting",
+        "electrical-db-board"
+       ],
+       "plumbing": [
+        "plumbing-leak-repair",
+        "plumbing-drain-unblocking",
+        "plumbing-tap-installation",
+        "plumbing-water-pump",
+        "plumbing-water-tank"
+       ]
+      },
+      "serviceDistricts": [
+       "Kandy",
+       "Matale"
+      ],
+      "travelRadiusKm": 25,
+      "baseVisitFeeLkr": 1500,
+      "qualifications": "NVQ Level 4",
+      "certifications": [],
+      "workingDays": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri",
+       "sat",
+       "sun"
+      ],
+      "workingHours": {
+       "start": "07:00",
+       "end": "20:00"
+      },
+      "online": true,
+      "worksOnDate": null,
+      "ratingAverage": 5,
+      "ratingCount": 2,
+      "completedJobs": 2
+     },
+     {
+      "uid": "VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+      "displayName": "Priya Selvam",
+      "photoURL": null,
+      "approvedAt": "2026-12-25T14:29:03.928Z",
+      "bio": "Plumbing and air conditioning for homes and small shops. I explain the work and the price before I start.",
+      "yearsOfExperience": 8,
+      "city": "Katugastota",
+      "district": "Kandy",
+      "languages": [
+       "sinhala",
+       "tamil"
+      ],
+      "skills": [
+       "PPR pipes",
+       "Water pumps",
+       "Bathroom fittings"
+      ],
+      "categoryIds": [
+       "plumbing",
+       "air-conditioning"
+      ],
+      "servicesByCategory": {
+       "air-conditioning": [
+        "ac-general-service",
+        "ac-gas-refill",
+        "ac-repair",
+        "ac-installation"
+       ],
+       "plumbing": [
+        "plumbing-leak-repair",
+        "plumbing-drain-unblocking",
+        "plumbing-tap-installation",
+        "plumbing-water-pump",
+        "plumbing-water-tank"
+       ]
+      },
+      "serviceDistricts": [
+       "Kandy",
+       "Matale"
+      ],
+      "travelRadiusKm": 25,
+      "baseVisitFeeLkr": 1200,
+      "qualifications": "NVQ Level 4",
+      "certifications": [
+       {
+        "name": "NVQ Plumbing Level 4",
+        "issuer": "VTA Kandy",
+        "year": 2019
+       }
+      ],
+      "workingDays": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri",
+       "sat"
+      ],
+      "workingHours": {
+       "start": "07:00",
+       "end": "20:00"
+      },
+      "online": false,
+      "worksOnDate": null,
+      "ratingAverage": 4,
+      "ratingCount": 1,
+      "completedJobs": 2
+     },
+     {
+      "uid": "s0sRYxOQwCb4h47HeHHEigcDbB6p",
+      "displayName": "Tharindu Jayasinghe",
+      "photoURL": null,
+      "approvedAt": "2026-12-25T14:29:03.631Z",
+      "bio": "I fix leaks and fit bathrooms, and I leave the place as clean as I found it. Six years in Kandy district.",
+      "yearsOfExperience": 6,
+      "city": "Peradeniya",
+      "district": "Kandy",
+      "languages": [],
+      "skills": [
+       "PPR pipes",
+       "Water pumps",
+       "Bathroom fittings"
+      ],
+      "categoryIds": [
+       "plumbing"
+      ],
+      "servicesByCategory": {
+       "plumbing": [
+        "plumbing-leak-repair",
+        "plumbing-drain-unblocking",
+        "plumbing-tap-installation",
+        "plumbing-water-pump",
+        "plumbing-water-tank"
+       ]
+      },
+      "serviceDistricts": [
+       "Kandy",
+       "Matale"
+      ],
+      "travelRadiusKm": 25,
+      "baseVisitFeeLkr": 1000,
+      "qualifications": "NVQ Level 4",
+      "certifications": [],
+      "workingDays": [
+       "mon",
+       "tue",
+       "wed",
+       "thu",
+       "fri",
+       "sat",
+       "sun"
+      ],
+      "workingHours": {
+       "start": "07:00",
+       "end": "20:00"
+      },
+      "online": true,
+      "worksOnDate": null,
+      "ratingAverage": 4,
+      "ratingCount": 1,
+      "completedJobs": 1
+     }
+    ],
+    "nextAfter": null,
+    "partial": false
+   },
+   "customer/payments": {
+    "items": [
+     {
+      "id": "HC8966917360E4E8F26A00E81C",
+      "bookingId": "itE6DIit3cAryaXGD0dH",
+      "title": "Water tank overflows at night",
+      "environment": "test",
+      "purpose": "final_balance",
+      "amountLkr": 8200,
+      "refundedLkr": 0,
+      "status": "successful",
+      "providerPending": false,
+      "providerPaymentId": "TEST8966917360E4E8F26A00E81C",
+      "createdAt": "2026-12-25T15:01:42.210Z",
+      "completedAt": "2026-12-25T15:01:58.131Z"
+     }
+    ],
+    "nextAfter": null,
+    "partial": false
+   },
+   "customer/cases": {
+    "items": [
+     {
+      "id": "fRE7XgEtXVaWxCunqHYOvFDu",
+      "kind": "completion_dispute",
+      "category": "work",
+      "status": "open",
+      "title": "Leak under the wash basin",
+      "bookingId": "TkANmDUPQXkvM2JwZnzV",
+      "resolution": null,
+      "createdAt": "2026-12-25T14:46:30.779Z",
+      "updatedAt": "2026-12-25T14:46:30.779Z"
+     }
+    ],
+    "nextAfter": null,
+    "partial": false
+   },
+   "conversations": [
+    {
+     "id": "Y04QlUymn3kAYTLIZmU4luYc_s0sRYxOQwCb4h47HeHHEigcDbB6p",
+     "requestId": "Y04QlUymn3kAYTLIZmU4luYc",
+     "bookingId": "J9Yjj60LUoQPGdD660Lf",
+     "title": "Shower pressure is very low",
+     "other": {
+      "name": "Tharindu Jayasinghe",
+      "photoURL": null
+     },
+     "preview": "Yes, I can be there at nine.",
+     "at": "2026-12-25T14:29:06.500Z",
+     "unread": true
+    }
+   ],
+   "notifications": {
+    "page": {
+     "items": [
+      {
+       "id": "A5iJLYTa2sQmzJvVHf9F",
+       "type": "payment",
+       "title": "Payment received: [Test] LKR 8,200",
+       "body": "Water tank overflows at night",
+       "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+       "read": false,
+       "createdAt": "2026-12-25T15:01:58.131Z"
+      },
+      {
+       "id": "qcP79VFzubZtLp2gq6k6",
+       "type": "completion_requested",
+       "title": "Please check your job again",
+       "body": "Water tank overflows at night: the technician says the work is done. Confirm it, or report a problem.",
+       "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+       "read": false,
+       "createdAt": "2026-12-25T14:54:40.190Z"
+      },
+      {
+       "id": "udpG5qLwYTb6wACQJA7P",
+       "type": "booking_cancelled",
+       "title": "Job cancelled by the technician",
+       "body": "Two bathroom taps are dripping: My van has broken down Your request is open again for other technicians.",
+       "link": "/customer/requests/pSoS2lWEICHkMTEXOPDZadVw",
+       "read": false,
+       "createdAt": "2026-12-25T14:46:27.199Z"
+      },
+      {
+       "id": "jUmxxqoH7HupCIDEA5FY",
+       "type": "visit_rescheduled",
+       "title": "The visit has been moved",
+       "body": "Two bathroom taps are dripping: now Dec 26, 2026, Afternoon (12pm – 4pm).",
+       "link": "/customer/bookings/o1K92lCOucu44SS3659z",
+       "read": false,
+       "createdAt": "2026-12-25T14:46:17.186Z"
+      },
+      {
+       "id": "K9hgaNI6puNq0eNwDPIB",
+       "type": "visit_rescheduled",
+       "title": "Your technician asked to move the visit",
+       "body": "Two bathroom taps are dripping: Dec 26, 2026, Afternoon (12pm – 4pm) — I have another job that morning",
+       "link": "/customer/bookings/o1K92lCOucu44SS3659z",
+       "read": false,
+       "createdAt": "2026-12-25T14:46:09.015Z"
+      },
+      {
+       "id": "GtSyURWz9pQHVzjrEOYI",
+       "type": "visit_confirmed",
+       "title": "Your visit with Tharindu Jayasinghe is booked",
+       "body": "Two bathroom taps are dripping — Dec 27, 2026, Morning (8am – 12pm). Visit fee LKR 1,000.",
+       "link": "/customer/bookings/o1K92lCOucu44SS3659z",
+       "read": false,
+       "createdAt": "2026-12-25T14:41:18.429Z"
+      },
+      {
+       "id": "r7HLECCV5ilVM08dZbbc",
+       "type": "booking_status",
+       "title": "Your technician is still working on the job",
+       "body": "Water tank overflows at night",
+       "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+       "read": false,
+       "createdAt": "2026-12-25T14:35:43.125Z"
+      },
+      {
+       "id": "0lU6aRp2RBLnOQuN3pHY",
+       "type": "completion_requested",
+       "title": "Is your job finished?",
+       "body": "Water tank overflows at night: the technician says the work is done. Confirm it, or report a problem.",
+       "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+       "read": false,
+       "createdAt": "2026-12-25T14:35:12.231Z"
+      },
+      {
+       "id": "lO0g-P02eC0I4D25q_jIWxGl5Uo5",
+       "type": "message",
+       "title": "2 new messages from Tharindu Jayasinghe",
+       "body": "Yes, I can be there at nine.",
+       "link": "/customer/bookings/J9Yjj60LUoQPGdD660Lf#messages-Y04QlUymn3kAYTLIZmU4luYc_s0sRYxOQwCb4h47HeHHEigcDbB6p",
+       "read": false,
+       "createdAt": "2026-12-25T14:29:06.500Z"
+      },
+      {
+       "id": "eGlQDfQOg8ABJlQLU5AD",
+       "type": "completion_requested",
+       "title": "Is your job finished?",
+       "body": "Leak under the wash basin: the technician says the work is done. Confirm it, or report a problem.",
+       "link": "/customer/bookings/TkANmDUPQXkvM2JwZnzV",
+       "read": false,
+       "createdAt": "2026-12-25T14:29:06.369Z"
+      },
+      {
+       "id": "wsLfBLKjyWRAhxaL9fnU",
+       "type": "booking_status",
+       "title": "Work has started",
+       "body": "Leak under the wash basin",
+       "link": "/customer/bookings/TkANmDUPQXkvM2JwZnzV",
+       "read": false,
+       "createdAt": "2026-12-25T14:29:06.306Z"
+      },
+      {
+       "id": "TpT02vjBqyk0Lw7L9Xr7",
+       "type": "quotation_received",
+       "title": "Your quotation is ready to approve",
+       "body": "Leak under the wash basin: LKR 8,500",
+       "link": "/customer/bookings/TkANmDUPQXkvM2JwZnzV",
+       "read": false,
+       "createdAt": "2026-12-25T14:29:06.225Z"
+      },
+      {
+       "id": "1U5QNH3gMA5mUj0PiEE0",
+       "type": "booking_status",
+       "title": "Your technician has arrived",
+       "body": "Leak under the wash basin",
+       "link": "/customer/bookings/TkANmDUPQXkvM2JwZnzV",
+       "read": false,
+       "createdAt": "2026-12-25T14:29:06.202Z"
+      },
+      {
+       "id": "NsuaXnx0rrwNwHg9SFlR",
+       "type": "booking_status",
+       "title": "Your technician is on the way",
+       "body": "Leak under the wash basin",
+       "link": "/customer/bookings/TkANmDUPQXkvM2JwZnzV",
+       "read": false,
+       "createdAt": "2026-12-25T14:29:06.180Z"
+      },
+      {
+       "id": "r1ukbDQGHWwc2zwsIMEL",
+       "type": "visit_confirmed",
+       "title": "Your visit with Kamal Silva is booked",
+       "body": "Leak under the wash basin — Dec 29, 2026, Morning (8am – 12pm). Visit fee LKR 1,500.",
+       "link": "/customer/bookings/TkANmDUPQXkvM2JwZnzV",
+       "read": false,
+       "createdAt": "2026-12-25T14:29:06.157Z"
+      },
+      {
+       "id": "pLhH2zY6ElCbwXfe7OUc",
+       "type": "request_offer",
+       "title": "New visit offer",
+       "body": "Kamal Silva offered to visit for LKR 1,500: Leak under the wash basin",
+       "link": "/customer/requests/85psjYTifJCP6pm9_cj3cZth",
+       "read": false,
+       "createdAt": "2026-12-25T14:29:06.131Z"
+      },
+      {
+       "id": "s7TJakuvWMCSdxyQgKMt",
+       "type": "request_submitted",
+       "title": "We've received your request",
+       "body": "Leak under the wash basin: technicians who cover your area can now offer a visit.",
+       "link": "/customer/requests/85psjYTifJCP6pm9_cj3cZth",
+       "read": false,
+       "createdAt": "2026-12-25T14:29:06.104Z"
+      },
+      {
+       "id": "KIrt3GwMoQlB3hAD1eeN",
+       "type": "booking_status",
+       "title": "Work has started",
+       "body": "Water tank overflows at night",
+       "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+       "read": false,
+       "createdAt": "2026-12-25T14:29:06.069Z"
+      },
+      {
+       "id": "XynwIcY8W2rqGVgTVwFp",
+       "type": "quotation_received",
+       "title": "Your quotation is ready to approve",
+       "body": "Water tank overflows at night: LKR 8,200",
+       "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+       "read": false,
+       "createdAt": "2026-12-25T14:29:05.988Z"
+      },
+      {
+       "id": "OYL6dRE4vimVr5xiOxEP",
+       "type": "booking_status",
+       "title": "Your technician has arrived",
+       "body": "Water tank overflows at night",
+       "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+       "read": false,
+       "createdAt": "2026-12-25T14:29:05.963Z"
+      }
+     ],
+     "nextAfter": "OYL6dRE4vimVr5xiOxEP",
+     "partial": false
+    },
+    "unread": 47
+   },
+   "customer/request?id=pSoS2lWEICHkMTEXOPDZadVw": {
+    "request": {
+     "id": "pSoS2lWEICHkMTEXOPDZadVw",
+     "mode": "quote_visit",
+     "status": "open",
+     "title": "Two bathroom taps are dripping",
+     "categoryName": "Plumbing",
+     "serviceName": "Tap and mixer installation",
+     "city": "Kandy",
+     "district": "Kandy",
+     "urgency": "normal",
+     "preferredSchedule": {
+      "kind": "scheduled",
+      "date": "2026-12-27",
+      "timeSlot": "morning"
+     },
+     "attachmentCount": 1,
+     "bookingId": null,
+     "bookingStatus": null,
+     "createdAt": "2026-12-25T14:29:05.427Z",
+     "categoryId": "plumbing",
+     "serviceId": "plumbing-tap-installation",
+     "subcategoryName": "Installations",
+     "description": "Water collects under the kitchen sink within an hour. It started two days ago after the tap was changed.",
+     "measurements": null,
+     "siteConditions": null,
+     "address": {
+      "addressId": "b1yjVdhep7XvPLZZ9hU5",
+      "label": "Home",
+      "recipientName": "Nimal Perera",
+      "contactNumber": "+94771000001",
+      "houseOrBuilding": "No. 12",
+      "street": "Temple Road",
+      "city": "Kandy",
+      "district": "Kandy",
+      "postalCode": "20000",
+      "directions": "Blue gate, after the bakery",
+      "location": null
+     },
+     "accessInstructions": "Ring the bell at the blue gate.",
+     "attachments": [
+      {
+       "storagePath": "serviceRequests/pSoS2lWEICHkMTEXOPDZadVw/media/cf5e380b-be8460c103534897a46c12275748429d.jpg",
+       "contentType": "image/jpeg",
+       "sizeBytes": 25662,
+       "kind": "image",
+       "name": "be8460c103534897a46c12275748429d.jpg",
+       "url": null
+      }
+     ],
+     "cancellation": null,
+     "history": [
+      {
+       "from": null,
+       "to": "open",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:29:05.427Z"
+      },
+      {
+       "from": "open",
+       "to": "assigned",
+       "actorRole": "customer",
+       "note": "Offer selected",
+       "at": "2026-12-25T14:41:18.429Z"
+      },
+      {
+       "from": "assigned",
+       "to": "open",
+       "actorRole": "technician",
+       "note": "Technician withdrew: My van has broken down",
+       "at": "2026-12-25T14:46:27.199Z"
+      }
+     ],
+     "expiresAt": "2027-01-01T14:29:05.425Z",
+     "selectedTechnicianId": null,
+     "canCancel": true
+    },
+    "available": 3,
+    "offers": [
+     {
+      "technicianId": "VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+      "status": "pending",
+      "inspectionFeeLkr": 0,
+      "proposedVisits": [
+       {
+        "date": "2026-12-26",
+        "timeSlot": "morning"
+       },
+       {
+        "date": "2026-12-26",
+        "timeSlot": "afternoon"
+       }
+      ],
+      "chosenVisit": null,
+      "message": "No visit fee if we go ahead.",
+      "conversationId": "pSoS2lWEICHkMTEXOPDZadVw_VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+      "createdAt": "2026-12-25T14:29:05.507Z",
+      "technician": {
+       "uid": "VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+       "displayName": "Priya Selvam",
+       "photoURL": null,
+       "phoneNumber": null,
+       "verified": true,
+       "approvedAt": "2026-12-25T14:29:03.928Z",
+       "yearsOfExperience": 8,
+       "skills": [
+        "PPR pipes",
+        "Water pumps",
+        "Bathroom fittings"
+       ],
+       "city": "Katugastota",
+       "district": "Kandy",
+       "ratingAverage": 4,
+       "ratingCount": 1,
+       "completedJobs": 2
+      }
+     },
+     {
+      "technicianId": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+      "status": "pending",
+      "inspectionFeeLkr": 1500,
+      "proposedVisits": [
+       {
+        "date": "2026-12-28",
+        "timeSlot": "morning"
+       },
+       {
+        "date": "2026-12-28",
+        "timeSlot": "afternoon"
+       }
+      ],
+      "chosenVisit": null,
+      "message": "I can bring spare mixers in case they need replacing.",
+      "conversationId": "pSoS2lWEICHkMTEXOPDZadVw_dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+      "createdAt": "2026-12-25T14:29:05.457Z",
+      "technician": {
+       "uid": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+       "displayName": "Kamal Silva",
+       "photoURL": null,
+       "phoneNumber": null,
+       "verified": true,
+       "approvedAt": "2026-12-25T14:29:03.273Z",
+       "yearsOfExperience": 11,
+       "skills": [
+        "PPR pipes",
+        "Water pumps",
+        "Bathroom fittings"
+       ],
+       "city": "Kandy",
+       "district": "Kandy",
+       "ratingAverage": 5,
+       "ratingCount": 2,
+       "completedJobs": 2
+      }
+     }
+    ],
+    "quotations": null,
+    "updates": [
+     {
+      "id": "udpG5qLwYTb6wACQJA7P",
+      "type": "booking_cancelled",
+      "title": "Job cancelled by the technician",
+      "body": "Two bathroom taps are dripping: My van has broken down Your request is open again for other technicians.",
+      "link": "/customer/requests/pSoS2lWEICHkMTEXOPDZadVw",
+      "read": false,
+      "createdAt": "2026-12-25T14:46:27.199Z"
+     },
+     {
+      "id": "jUmxxqoH7HupCIDEA5FY",
+      "type": "visit_rescheduled",
+      "title": "The visit has been moved",
+      "body": "Two bathroom taps are dripping: now Dec 26, 2026, Afternoon (12pm – 4pm).",
+      "link": "/customer/bookings/o1K92lCOucu44SS3659z",
+      "read": false,
+      "createdAt": "2026-12-25T14:46:17.186Z"
+     },
+     {
+      "id": "K9hgaNI6puNq0eNwDPIB",
+      "type": "visit_rescheduled",
+      "title": "Your technician asked to move the visit",
+      "body": "Two bathroom taps are dripping: Dec 26, 2026, Afternoon (12pm – 4pm) — I have another job that morning",
+      "link": "/customer/bookings/o1K92lCOucu44SS3659z",
+      "read": false,
+      "createdAt": "2026-12-25T14:46:09.015Z"
+     },
+     {
+      "id": "GtSyURWz9pQHVzjrEOYI",
+      "type": "visit_confirmed",
+      "title": "Your visit with Tharindu Jayasinghe is booked",
+      "body": "Two bathroom taps are dripping — Dec 27, 2026, Morning (8am – 12pm). Visit fee LKR 1,000.",
+      "link": "/customer/bookings/o1K92lCOucu44SS3659z",
+      "read": false,
+      "createdAt": "2026-12-25T14:41:18.429Z"
+     },
+     {
+      "id": "0nAMx01zjIvoskQiUGBx",
+      "type": "request_offer",
+      "title": "New visit offer",
+      "body": "Priya Selvam offered to visit for free: Two bathroom taps are dripping",
+      "link": "/customer/requests/pSoS2lWEICHkMTEXOPDZadVw",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.507Z"
+     },
+     {
+      "id": "IdanGhd9PXfrF0mvd8KI",
+      "type": "request_offer",
+      "title": "New visit offer",
+      "body": "Tharindu Jayasinghe offered to visit for LKR 1,000: Two bathroom taps are dripping",
+      "link": "/customer/requests/pSoS2lWEICHkMTEXOPDZadVw",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.482Z"
+     },
+     {
+      "id": "4ekj26CLVJ1uGuZnm3Ef",
+      "type": "request_offer",
+      "title": "New visit offer",
+      "body": "Kamal Silva offered to visit for LKR 1,500: Two bathroom taps are dripping",
+      "link": "/customer/requests/pSoS2lWEICHkMTEXOPDZadVw",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.457Z"
+     },
+     {
+      "id": "SuZlWHaZ8FgpxieUru6a",
+      "type": "request_submitted",
+      "title": "We've received your request",
+      "body": "Two bathroom taps are dripping: technicians who cover your area can now offer a visit.",
+      "link": "/customer/requests/pSoS2lWEICHkMTEXOPDZadVw",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.427Z"
+     }
+    ]
+   },
+   "customer/request?id=pZIB5FS3VIAbeHig9LHVCpmK": {
+    "request": {
+     "id": "pZIB5FS3VIAbeHig9LHVCpmK",
+     "mode": "quote_online",
+     "status": "open",
+     "title": "New sink pipes for the kitchen",
+     "categoryName": "Plumbing",
+     "serviceName": "Leak detection and repair",
+     "city": "Kandy",
+     "district": "Kandy",
+     "urgency": "normal",
+     "preferredSchedule": {
+      "kind": "flexible"
+     },
+     "attachmentCount": 2,
+     "bookingId": null,
+     "bookingStatus": null,
+     "createdAt": "2026-12-25T14:29:05.571Z",
+     "categoryId": "plumbing",
+     "serviceId": "plumbing-leak-repair",
+     "subcategoryName": "Repairs",
+     "description": "Water collects under the kitchen sink within an hour. It started two days ago after the tap was changed.",
+     "measurements": "About 3 m of 1.5 inch pipe",
+     "siteConditions": "Ground floor, parking at the gate",
+     "address": {
+      "addressId": "b1yjVdhep7XvPLZZ9hU5",
+      "label": "Home",
+      "recipientName": "Nimal Perera",
+      "contactNumber": "+94771000001",
+      "houseOrBuilding": "No. 12",
+      "street": "Temple Road",
+      "city": "Kandy",
+      "district": "Kandy",
+      "postalCode": "20000",
+      "directions": "Blue gate, after the bakery",
+      "location": null
+     },
+     "accessInstructions": "Ring the bell at the blue gate.",
+     "attachments": [
+      {
+       "storagePath": "serviceRequests/pZIB5FS3VIAbeHig9LHVCpmK/media/cc6a1581-2c5b8270524945c3acf1402ddd336472.jpg",
+       "contentType": "image/jpeg",
+       "sizeBytes": 25662,
+       "kind": "image",
+       "name": "2c5b8270524945c3acf1402ddd336472.jpg",
+       "url": null
+      },
+      {
+       "storagePath": "serviceRequests/pZIB5FS3VIAbeHig9LHVCpmK/media/cc6a1581-6fc0337e4fca4c42b0032b75da58defc.jpg",
+       "contentType": "image/jpeg",
+       "sizeBytes": 26874,
+       "kind": "image",
+       "name": "6fc0337e4fca4c42b0032b75da58defc.jpg",
+       "url": null
+      }
+     ],
+     "cancellation": null,
+     "history": [
+      {
+       "from": null,
+       "to": "open",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:29:05.571Z"
+      }
+     ],
+     "expiresAt": "2027-01-01T14:29:05.569Z",
+     "selectedTechnicianId": null,
+     "canCancel": true
+    },
+    "available": 3,
+    "offers": null,
+    "quotations": [
+     {
+      "id": "9WL3O7WBFoRcewwfv9FHbni-",
+      "status": "submitted",
+      "version": 1,
+      "mode": "quote_online",
+      "technicianId": "VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+      "inspectionFindings": null,
+      "lineItems": [
+       {
+        "kind": "labour",
+        "description": "Replace the trap and reseal the joints",
+        "quantity": 1,
+        "unitPriceLkr": 4500,
+        "amountLkr": 4500
+       },
+       {
+        "kind": "materials",
+        "description": "PVC bottle trap and sealant",
+        "quantity": 2,
+        "unitPriceLkr": 1250,
+        "amountLkr": 2500
+       }
+      ],
+      "labourLkr": 4500,
+      "materialsLkr": 2500,
+      "additionalLkr": 0,
+      "inspectionFeeLkr": 0,
+      "totalLkr": 7000,
+      "estimatedDurationHours": 3,
+      "exclusions": "Tiling and painting",
+      "assumptions": "The wall behind the sink is dry.",
+      "notes": null,
+      "revisionOfQuotationId": null,
+      "revisionReason": null,
+      "differences": null,
+      "decisionReason": null,
+      "createdAt": "2026-12-25T14:29:05.622Z",
+      "validUntil": "2027-01-08T14:29:05.621Z",
+      "decidedAt": null,
+      "acceptedAt": null,
+      "conversationId": "pZIB5FS3VIAbeHig9LHVCpmK_VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+      "technician": {
+       "uid": "VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+       "displayName": "Priya Selvam",
+       "photoURL": null,
+       "phoneNumber": null,
+       "verified": true,
+       "approvedAt": "2026-12-25T14:29:03.928Z",
+       "yearsOfExperience": 8,
+       "skills": [
+        "PPR pipes",
+        "Water pumps",
+        "Bathroom fittings"
+       ],
+       "city": "Katugastota",
+       "district": "Kandy",
+       "ratingAverage": 4,
+       "ratingCount": 1,
+       "completedJobs": 2
+      }
+     },
+     {
+      "id": "B9G4njjWW0vPvoqaZOcK4_gP",
+      "status": "submitted",
+      "version": 1,
+      "mode": "quote_online",
+      "technicianId": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+      "inspectionFindings": null,
+      "lineItems": [
+       {
+        "kind": "labour",
+        "description": "Replace the trap and reseal the joints",
+        "quantity": 1,
+        "unitPriceLkr": 4500,
+        "amountLkr": 4500
+       },
+       {
+        "kind": "materials",
+        "description": "PVC bottle trap and sealant",
+        "quantity": 2,
+        "unitPriceLkr": 1250,
+        "amountLkr": 2500
+       }
+      ],
+      "labourLkr": 4500,
+      "materialsLkr": 2500,
+      "additionalLkr": 0,
+      "inspectionFeeLkr": 0,
+      "totalLkr": 7000,
+      "estimatedDurationHours": 3,
+      "exclusions": "Tiling and painting",
+      "assumptions": "The wall behind the sink is dry.",
+      "notes": null,
+      "revisionOfQuotationId": null,
+      "revisionReason": null,
+      "differences": null,
+      "decisionReason": null,
+      "createdAt": "2026-12-25T14:29:05.598Z",
+      "validUntil": "2027-01-08T14:29:05.596Z",
+      "decidedAt": null,
+      "acceptedAt": null,
+      "conversationId": "pZIB5FS3VIAbeHig9LHVCpmK_dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+      "technician": {
+       "uid": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+       "displayName": "Kamal Silva",
+       "photoURL": null,
+       "phoneNumber": null,
+       "verified": true,
+       "approvedAt": "2026-12-25T14:29:03.273Z",
+       "yearsOfExperience": 11,
+       "skills": [
+        "PPR pipes",
+        "Water pumps",
+        "Bathroom fittings"
+       ],
+       "city": "Kandy",
+       "district": "Kandy",
+       "ratingAverage": 5,
+       "ratingCount": 2,
+       "completedJobs": 2
+      }
+     }
+    ],
+    "updates": [
+     {
+      "id": "hDkixP0TiWX391RpKKmd",
+      "type": "quotation_received",
+      "title": "New quotation",
+      "body": "Priya Selvam quoted LKR 7,000: New sink pipes for the kitchen",
+      "link": "/customer/requests/pZIB5FS3VIAbeHig9LHVCpmK",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.622Z"
+     },
+     {
+      "id": "FqWqdX8c477gqp6ttyFV",
+      "type": "quotation_received",
+      "title": "New quotation",
+      "body": "Kamal Silva quoted LKR 7,000: New sink pipes for the kitchen",
+      "link": "/customer/requests/pZIB5FS3VIAbeHig9LHVCpmK",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.598Z"
+     },
+     {
+      "id": "gcBoHxiOEzjqoCAJkEHT",
+      "type": "request_submitted",
+      "title": "We've received your request",
+      "body": "New sink pipes for the kitchen: technicians who cover your area can now send you a quotation.",
+      "link": "/customer/requests/pZIB5FS3VIAbeHig9LHVCpmK",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.571Z"
+     }
+    ]
+   },
+   "customer/booking?id=TkANmDUPQXkvM2JwZnzV": {
+    "booking": {
+     "id": "TkANmDUPQXkvM2JwZnzV",
+     "requestId": "85psjYTifJCP6pm9_cj3cZth",
+     "mode": "quote_visit",
+     "status": "completion_disputed",
+     "title": "Leak under the wash basin",
+     "serviceName": "Leak detection and repair",
+     "city": "Kandy",
+     "district": "Kandy",
+     "inspectionFeeLkr": 1500,
+     "agreedTotalLkr": 8500,
+     "createdAt": "2026-12-25T14:29:06.157Z",
+     "updatedAt": "2026-12-25T14:46:30.779Z",
+     "customerId": "J0jsQ0TrCGcEraA9M3P7fbWn1CIr",
+     "technicianId": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+     "etaMinutes": null,
+     "scheduledVisit": {
+      "date": "2026-12-29",
+      "timeSlot": "morning"
+     },
+     "technicianMessage": null,
+     "visitConfirmedAt": "2026-12-25T14:29:06.157Z",
+     "enRouteAt": "2026-12-25T14:29:06.180Z",
+     "arrivedAt": "2026-12-25T14:29:06.202Z",
+     "confirmedAt": "2026-12-25T14:29:06.283Z",
+     "workStartedAt": "2026-12-25T14:29:06.306Z",
+     "completedAt": null,
+     "quotationCount": 1,
+     "acceptedQuotationId": "NpdzsRKtPz7Tlk5ek4wM2eot",
+     "conversationId": "85psjYTifJCP6pm9_cj3cZth_dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+     "cancellation": null,
+     "payment": {
+      "status": "awaiting_completion",
+      "visitFeeLkr": 1500,
+      "repairChargesLkr": 7000,
+      "totalDueLkr": 8500
+     },
+     "technician": {
+      "uid": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+      "displayName": "Kamal Silva",
+      "photoURL": null,
+      "phoneNumber": "+94771000011",
+      "verified": true,
+      "approvedAt": "2026-12-25T14:29:03.273Z",
+      "yearsOfExperience": 11,
+      "skills": [
+       "PPR pipes",
+       "Water pumps",
+       "Bathroom fittings"
+      ],
+      "city": "Kandy",
+      "district": "Kandy",
+      "ratingAverage": 5,
+      "ratingCount": 2,
+      "completedJobs": 2
+     },
+     "quotations": [
+      {
+       "id": "NpdzsRKtPz7Tlk5ek4wM2eot",
+       "status": "accepted",
+       "version": 1,
+       "mode": "quote_visit",
+       "technicianId": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+       "inspectionFindings": "The bottle trap under the sink is cracked and the waste joint leaks. The tap itself is fine.",
+       "lineItems": [
+        {
+         "kind": "labour",
+         "description": "Replace the trap and reseal the joints",
+         "quantity": 1,
+         "unitPriceLkr": 4500,
+         "amountLkr": 4500
+        },
+        {
+         "kind": "materials",
+         "description": "PVC bottle trap and sealant",
+         "quantity": 2,
+         "unitPriceLkr": 1250,
+         "amountLkr": 2500
+        }
+       ],
+       "labourLkr": 4500,
+       "materialsLkr": 2500,
+       "additionalLkr": 0,
+       "inspectionFeeLkr": 1500,
+       "totalLkr": 8500,
+       "estimatedDurationHours": 2,
+       "exclusions": null,
+       "assumptions": null,
+       "notes": "I'll bring the parts with me.",
+       "revisionOfQuotationId": null,
+       "revisionReason": null,
+       "differences": null,
+       "decisionReason": null,
+       "createdAt": "2026-12-25T14:29:06.225Z",
+       "validUntil": "2027-01-01T14:29:06.224Z",
+       "decidedAt": "2026-12-25T14:29:06.283Z",
+       "acceptedAt": "2026-12-25T14:29:06.283Z"
+      }
+     ],
+     "history": [
+      {
+       "from": null,
+       "to": "visit_scheduled",
+       "actorRole": "customer",
+       "note": "Visit 2026-12-29 (morning), visit fee LKR 1,500",
+       "at": "2026-12-25T14:29:06.157Z"
+      },
+      {
+       "from": "visit_scheduled",
+       "to": "en_route",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:06.180Z"
+      },
+      {
+       "from": "en_route",
+       "to": "inspecting",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:06.202Z"
+      },
+      {
+       "from": "inspecting",
+       "to": "awaiting_customer_approval",
+       "actorRole": "technician",
+       "note": "Quotation v1: LKR 8,500",
+       "at": "2026-12-25T14:29:06.225Z"
+      },
+      {
+       "from": "awaiting_customer_approval",
+       "to": "confirmed",
+       "actorRole": "customer",
+       "note": "Approved LKR 8,500",
+       "at": "2026-12-25T14:29:06.283Z"
+      },
+      {
+       "from": "confirmed",
+       "to": "work_in_progress",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:06.306Z"
+      },
+      {
+       "from": "work_in_progress",
+       "to": "completion_requested",
+       "actorRole": "technician",
+       "note": "Agreed price LKR 8,500",
+       "at": "2026-12-25T14:29:06.369Z"
+      },
+      {
+       "from": "completion_requested",
+       "to": "completion_disputed",
+       "actorRole": "customer",
+       "note": "The customer reported a problem",
+       "at": "2026-12-25T14:46:30.779Z"
+      }
+     ],
+     "reschedules": [],
+     "completions": [
+      {
+       "id": "9XbH-OkeeNagu7USGC-mpdJI",
+       "number": 1,
+       "status": "disputed",
+       "notes": "New trap fitted and tested with the sink full. No leaks after half an hour.",
+       "agreedTotalLkr": 8500,
+       "photos": [
+        {
+         "kind": "before",
+         "name": "before.jpg",
+         "contentType": "image/jpeg",
+         "sizeBytes": 25662,
+         "href": "/api/bookings/TkANmDUPQXkvM2JwZnzV/completions/9XbH-OkeeNagu7USGC-mpdJI/0"
+        },
+        {
+         "kind": "after",
+         "name": "after.jpg",
+         "contentType": "image/jpeg",
+         "sizeBytes": 26874,
+         "href": "/api/bookings/TkANmDUPQXkvM2JwZnzV/completions/9XbH-OkeeNagu7USGC-mpdJI/1"
+        }
+       ],
+       "requestedAt": "2026-12-25T14:29:06.369Z",
+       "decidedAt": "2026-12-25T14:46:30.779Z",
+       "decidedByRole": "customer",
+       "decisionNote": "The joint still leaks a little when the tap is open."
+      }
+     ],
+     "disputeCaseId": "fRE7XgEtXVaWxCunqHYOvFDu",
+     "allowed": {
+      "steps": [],
+      "submitQuotation": false,
+      "quotationIsPriceChange": true,
+      "decideQuotationId": null,
+      "cancel": null,
+      "requestReschedule": false,
+      "respondRescheduleId": null,
+      "withdrawRescheduleId": null,
+      "requestCompletion": false,
+      "withdrawCompletionId": null,
+      "answerCompletionId": "9XbH-OkeeNagu7USGC-mpdJI",
+      "decideCompletion": false
+     },
+     "stage": {
+      "index": 6,
+      "count": 8,
+      "label": "Customer check",
+      "next": "You reported a problem. The technician can put it right and ask you again; Handy Ceylon can step in."
+     },
+     "stages": [
+      "Visit booked",
+      "On the way",
+      "Inspection",
+      "Final quotation",
+      "Job confirmed",
+      "Work in progress",
+      "Customer check",
+      "Completed"
+     ]
+    },
+    "request": {
+     "id": "85psjYTifJCP6pm9_cj3cZth",
+     "mode": "quote_visit",
+     "status": "assigned",
+     "title": "Leak under the wash basin",
+     "categoryName": "Plumbing",
+     "serviceName": "Leak detection and repair",
+     "city": "Kandy",
+     "district": "Kandy",
+     "urgency": "normal",
+     "preferredSchedule": {
+      "kind": "scheduled",
+      "date": "2026-12-27",
+      "timeSlot": "morning"
+     },
+     "attachmentCount": 0,
+     "bookingId": "TkANmDUPQXkvM2JwZnzV",
+     "bookingStatus": "completion_disputed",
+     "createdAt": "2026-12-25T14:29:06.104Z",
+     "categoryId": "plumbing",
+     "serviceId": "plumbing-leak-repair",
+     "subcategoryName": "Repairs",
+     "description": "Water collects under the kitchen sink within an hour. It started two days ago after the tap was changed.",
+     "measurements": null,
+     "siteConditions": null,
+     "address": {
+      "addressId": "b1yjVdhep7XvPLZZ9hU5",
+      "label": "Home",
+      "recipientName": "Nimal Perera",
+      "contactNumber": "+94771000001",
+      "houseOrBuilding": "No. 12",
+      "street": "Temple Road",
+      "city": "Kandy",
+      "district": "Kandy",
+      "postalCode": "20000",
+      "directions": "Blue gate, after the bakery",
+      "location": null
+     },
+     "accessInstructions": "Ring the bell at the blue gate.",
+     "attachments": [],
+     "cancellation": null,
+     "history": [
+      {
+       "from": null,
+       "to": "open",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:29:06.104Z"
+      },
+      {
+       "from": "open",
+       "to": "assigned",
+       "actorRole": "customer",
+       "note": "Offer selected",
+       "at": "2026-12-25T14:29:06.157Z"
+      }
+     ],
+     "expiresAt": "2027-01-01T14:29:06.102Z",
+     "selectedTechnicianId": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+     "canCancel": true
+    },
+    "updates": [
+     {
+      "id": "eGlQDfQOg8ABJlQLU5AD",
+      "type": "completion_requested",
+      "title": "Is your job finished?",
+      "body": "Leak under the wash basin: the technician says the work is done. Confirm it, or report a problem.",
+      "link": "/customer/bookings/TkANmDUPQXkvM2JwZnzV",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:06.369Z"
+     },
+     {
+      "id": "wsLfBLKjyWRAhxaL9fnU",
+      "type": "booking_status",
+      "title": "Work has started",
+      "body": "Leak under the wash basin",
+      "link": "/customer/bookings/TkANmDUPQXkvM2JwZnzV",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:06.306Z"
+     },
+     {
+      "id": "TpT02vjBqyk0Lw7L9Xr7",
+      "type": "quotation_received",
+      "title": "Your quotation is ready to approve",
+      "body": "Leak under the wash basin: LKR 8,500",
+      "link": "/customer/bookings/TkANmDUPQXkvM2JwZnzV",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:06.225Z"
+     },
+     {
+      "id": "1U5QNH3gMA5mUj0PiEE0",
+      "type": "booking_status",
+      "title": "Your technician has arrived",
+      "body": "Leak under the wash basin",
+      "link": "/customer/bookings/TkANmDUPQXkvM2JwZnzV",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:06.202Z"
+     },
+     {
+      "id": "NsuaXnx0rrwNwHg9SFlR",
+      "type": "booking_status",
+      "title": "Your technician is on the way",
+      "body": "Leak under the wash basin",
+      "link": "/customer/bookings/TkANmDUPQXkvM2JwZnzV",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:06.180Z"
+     },
+     {
+      "id": "r1ukbDQGHWwc2zwsIMEL",
+      "type": "visit_confirmed",
+      "title": "Your visit with Kamal Silva is booked",
+      "body": "Leak under the wash basin — Dec 29, 2026, Morning (8am – 12pm). Visit fee LKR 1,500.",
+      "link": "/customer/bookings/TkANmDUPQXkvM2JwZnzV",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:06.157Z"
+     },
+     {
+      "id": "pLhH2zY6ElCbwXfe7OUc",
+      "type": "request_offer",
+      "title": "New visit offer",
+      "body": "Kamal Silva offered to visit for LKR 1,500: Leak under the wash basin",
+      "link": "/customer/requests/85psjYTifJCP6pm9_cj3cZth",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:06.131Z"
+     },
+     {
+      "id": "s7TJakuvWMCSdxyQgKMt",
+      "type": "request_submitted",
+      "title": "We've received your request",
+      "body": "Leak under the wash basin: technicians who cover your area can now offer a visit.",
+      "link": "/customer/requests/85psjYTifJCP6pm9_cj3cZth",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:06.104Z"
+     }
+    ],
+    "payment": {
+     "bookingId": "TkANmDUPQXkvM2JwZnzV",
+     "bookingStatus": "completion_disputed",
+     "environment": "test",
+     "status": "awaiting_completion",
+     "lines": [
+      {
+       "label": "Visit fee",
+       "amountLkr": 1500
+      },
+      {
+       "label": "Labour",
+       "amountLkr": 4500
+      },
+      {
+       "label": "Materials",
+       "amountLkr": 2500
+      }
+     ],
+     "totalLkr": 8500,
+     "paidOnlineLkr": 0,
+     "paidCashLkr": 0,
+     "refundedLkr": 0,
+     "chargedBackLkr": 0,
+     "balanceLkr": 8500,
+     "payable": {
+      "purpose": "visit_fee",
+      "amountLkr": 1500
+     },
+     "online": {
+      "available": true,
+      "maxLkr": 50000
+     },
+     "needsEmail": false,
+     "pendingCash": null,
+     "openCheckout": null,
+     "canRequestRefund": false,
+     "refunds": [],
+     "ledger": [],
+     "settlement": null
+    },
+    "review": null,
+    "cases": [
+     {
+      "id": "fRE7XgEtXVaWxCunqHYOvFDu",
+      "kind": "completion_dispute",
+      "category": "work",
+      "status": "open",
+      "title": "Leak under the wash basin",
+      "bookingId": "TkANmDUPQXkvM2JwZnzV",
+      "resolution": null,
+      "createdAt": "2026-12-25T14:46:30.779Z",
+      "updatedAt": "2026-12-25T14:46:30.779Z"
+     }
+    ]
+   },
+   "customer/booking?id=Nen8AbhPYvzWNrXKth96": {
+    "booking": {
+     "id": "Nen8AbhPYvzWNrXKth96",
+     "requestId": "pWdNjiKijwsGGCVlEbsdlDft",
+     "mode": "urgent",
+     "status": "technician_assigned",
+     "title": "Pipe burst in the kitchen",
+     "serviceName": "Leak detection and repair",
+     "city": "Kandy",
+     "district": "Kandy",
+     "inspectionFeeLkr": 2000,
+     "agreedTotalLkr": null,
+     "createdAt": "2026-12-25T14:29:05.677Z",
+     "updatedAt": "2026-12-25T14:29:05.677Z",
+     "customerId": "J0jsQ0TrCGcEraA9M3P7fbWn1CIr",
+     "technicianId": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+     "etaMinutes": 45,
+     "scheduledVisit": null,
+     "technicianMessage": "Please close the main valve until I get there.",
+     "visitConfirmedAt": null,
+     "enRouteAt": null,
+     "arrivedAt": null,
+     "confirmedAt": null,
+     "workStartedAt": null,
+     "completedAt": null,
+     "quotationCount": 0,
+     "acceptedQuotationId": null,
+     "conversationId": "pWdNjiKijwsGGCVlEbsdlDft_dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+     "cancellation": null,
+     "payment": {
+      "status": "awaiting_completion",
+      "visitFeeLkr": 2000,
+      "repairChargesLkr": 0,
+      "totalDueLkr": 2000
+     },
+     "technician": {
+      "uid": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+      "displayName": "Kamal Silva",
+      "photoURL": null,
+      "phoneNumber": "+94771000011",
+      "verified": true,
+      "approvedAt": "2026-12-25T14:29:03.273Z",
+      "yearsOfExperience": 11,
+      "skills": [
+       "PPR pipes",
+       "Water pumps",
+       "Bathroom fittings"
+      ],
+      "city": "Kandy",
+      "district": "Kandy",
+      "ratingAverage": 5,
+      "ratingCount": 2,
+      "completedJobs": 2
+     },
+     "quotations": [],
+     "history": [
+      {
+       "from": null,
+       "to": "technician_assigned",
+       "actorRole": "technician",
+       "note": "Inspection fee LKR 2,000",
+       "at": "2026-12-25T14:29:05.677Z"
+      }
+     ],
+     "reschedules": [],
+     "completions": [],
+     "disputeCaseId": null,
+     "allowed": {
+      "steps": [
+       "confirm_visit"
+      ],
+      "submitQuotation": false,
+      "quotationIsPriceChange": false,
+      "decideQuotationId": null,
+      "cancel": {
+       "reopensRequest": false,
+       "inspectionFeeDue": false
+      },
+      "requestReschedule": false,
+      "respondRescheduleId": null,
+      "withdrawRescheduleId": null,
+      "requestCompletion": false,
+      "withdrawCompletionId": null,
+      "answerCompletionId": null,
+      "decideCompletion": false
+     },
+     "stage": {
+      "index": 0,
+      "count": 9,
+      "label": "Technician assigned",
+      "next": "Check the inspection fee and arrival time below, then confirm the visit."
+     },
+     "stages": [
+      "Technician assigned",
+      "Visit confirmed",
+      "On the way",
+      "Inspection",
+      "Quotation",
+      "Job confirmed",
+      "Work in progress",
+      "Customer check",
+      "Completed"
+     ]
+    },
+    "request": {
+     "id": "pWdNjiKijwsGGCVlEbsdlDft",
+     "mode": "urgent",
+     "status": "assigned",
+     "title": "Pipe burst in the kitchen",
+     "categoryName": "Plumbing",
+     "serviceName": "Leak detection and repair",
+     "city": "Kandy",
+     "district": "Kandy",
+     "urgency": "emergency",
+     "preferredSchedule": {
+      "kind": "asap"
+     },
+     "attachmentCount": 0,
+     "bookingId": "Nen8AbhPYvzWNrXKth96",
+     "bookingStatus": "technician_assigned",
+     "createdAt": "2026-12-25T14:29:05.653Z",
+     "categoryId": "plumbing",
+     "serviceId": "plumbing-leak-repair",
+     "subcategoryName": "Repairs",
+     "description": "Water collects under the kitchen sink within an hour. It started two days ago after the tap was changed.",
+     "measurements": null,
+     "siteConditions": null,
+     "address": {
+      "addressId": "b1yjVdhep7XvPLZZ9hU5",
+      "label": "Home",
+      "recipientName": "Nimal Perera",
+      "contactNumber": "+94771000001",
+      "houseOrBuilding": "No. 12",
+      "street": "Temple Road",
+      "city": "Kandy",
+      "district": "Kandy",
+      "postalCode": "20000",
+      "directions": "Blue gate, after the bakery",
+      "location": null
+     },
+     "accessInstructions": "Ring the bell at the blue gate.",
+     "attachments": [],
+     "cancellation": null,
+     "history": [
+      {
+       "from": null,
+       "to": "open",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:29:05.653Z"
+      },
+      {
+       "from": "open",
+       "to": "assigned",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:05.677Z"
+      }
+     ],
+     "expiresAt": "2026-12-26T14:29:05.652Z",
+     "selectedTechnicianId": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+     "canCancel": true
+    },
+    "updates": [
+     {
+      "id": "toO5LqfS93pJn8jP1c1F",
+      "type": "technician_accepted",
+      "title": "A technician accepted your request",
+      "body": "Kamal Silva can arrive in about 45 minutes. Confirm the visit to go ahead.",
+      "link": "/customer/bookings/Nen8AbhPYvzWNrXKth96",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.677Z"
+     },
+     {
+      "id": "mydB1sITQdlQbOfjB0zy",
+      "type": "request_submitted",
+      "title": "We've received your request",
+      "body": "Pipe burst in the kitchen: verified technicians near you can now accept it.",
+      "link": "/customer/requests/pWdNjiKijwsGGCVlEbsdlDft",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.653Z"
+     }
+    ],
+    "payment": {
+     "bookingId": "Nen8AbhPYvzWNrXKth96",
+     "bookingStatus": "technician_assigned",
+     "environment": "test",
+     "status": "awaiting_completion",
+     "lines": [
+      {
+       "label": "Inspection fee",
+       "amountLkr": 2000
+      }
+     ],
+     "totalLkr": 2000,
+     "paidOnlineLkr": 0,
+     "paidCashLkr": 0,
+     "refundedLkr": 0,
+     "chargedBackLkr": 0,
+     "balanceLkr": 2000,
+     "payable": null,
+     "online": {
+      "available": true,
+      "maxLkr": 50000
+     },
+     "needsEmail": false,
+     "pendingCash": null,
+     "openCheckout": null,
+     "canRequestRefund": false,
+     "refunds": [],
+     "ledger": [],
+     "settlement": null
+    },
+    "review": null,
+    "cases": []
+   },
+   "customer/booking?id=J9Yjj60LUoQPGdD660Lf": {
+    "booking": {
+     "id": "J9Yjj60LUoQPGdD660Lf",
+     "requestId": "Y04QlUymn3kAYTLIZmU4luYc",
+     "mode": "quote_visit",
+     "status": "awaiting_customer_approval",
+     "title": "Shower pressure is very low",
+     "serviceName": "Leak detection and repair",
+     "city": "Kandy",
+     "district": "Kandy",
+     "inspectionFeeLkr": 1000,
+     "agreedTotalLkr": null,
+     "createdAt": "2026-12-25T14:29:05.763Z",
+     "updatedAt": "2026-12-25T14:29:05.834Z",
+     "customerId": "J0jsQ0TrCGcEraA9M3P7fbWn1CIr",
+     "technicianId": "s0sRYxOQwCb4h47HeHHEigcDbB6p",
+     "etaMinutes": null,
+     "scheduledVisit": {
+      "date": "2026-12-28",
+      "timeSlot": "morning"
+     },
+     "technicianMessage": null,
+     "visitConfirmedAt": "2026-12-25T14:29:05.763Z",
+     "enRouteAt": "2026-12-25T14:29:05.787Z",
+     "arrivedAt": "2026-12-25T14:29:05.809Z",
+     "confirmedAt": null,
+     "workStartedAt": null,
+     "completedAt": null,
+     "quotationCount": 1,
+     "acceptedQuotationId": null,
+     "conversationId": "Y04QlUymn3kAYTLIZmU4luYc_s0sRYxOQwCb4h47HeHHEigcDbB6p",
+     "cancellation": null,
+     "payment": {
+      "status": "awaiting_completion",
+      "visitFeeLkr": 1000,
+      "repairChargesLkr": 0,
+      "totalDueLkr": 1000
+     },
+     "technician": {
+      "uid": "s0sRYxOQwCb4h47HeHHEigcDbB6p",
+      "displayName": "Tharindu Jayasinghe",
+      "photoURL": null,
+      "phoneNumber": "+94771000012",
+      "verified": true,
+      "approvedAt": "2026-12-25T14:29:03.631Z",
+      "yearsOfExperience": 6,
+      "skills": [
+       "PPR pipes",
+       "Water pumps",
+       "Bathroom fittings"
+      ],
+      "city": "Peradeniya",
+      "district": "Kandy",
+      "ratingAverage": 4,
+      "ratingCount": 1,
+      "completedJobs": 1
+     },
+     "quotations": [
+      {
+       "id": "d8t6voqxYVZ6Cczu84cSFK3w",
+       "status": "submitted",
+       "version": 1,
+       "mode": "quote_visit",
+       "technicianId": "s0sRYxOQwCb4h47HeHHEigcDbB6p",
+       "inspectionFindings": "The bottle trap under the sink is cracked and the waste joint leaks. The tap itself is fine.",
+       "lineItems": [
+        {
+         "kind": "labour",
+         "description": "Replace the trap and reseal the joints",
+         "quantity": 1,
+         "unitPriceLkr": 4500,
+         "amountLkr": 4500
+        },
+        {
+         "kind": "materials",
+         "description": "PVC bottle trap and sealant",
+         "quantity": 2,
+         "unitPriceLkr": 1250,
+         "amountLkr": 2500
+        }
+       ],
+       "labourLkr": 4500,
+       "materialsLkr": 2500,
+       "additionalLkr": 0,
+       "inspectionFeeLkr": 1000,
+       "totalLkr": 8000,
+       "estimatedDurationHours": 2,
+       "exclusions": null,
+       "assumptions": null,
+       "notes": "I'll bring the parts with me.",
+       "revisionOfQuotationId": null,
+       "revisionReason": null,
+       "differences": null,
+       "decisionReason": null,
+       "createdAt": "2026-12-25T14:29:05.834Z",
+       "validUntil": "2027-01-01T14:29:05.832Z",
+       "decidedAt": null,
+       "acceptedAt": null
+      }
+     ],
+     "history": [
+      {
+       "from": null,
+       "to": "visit_scheduled",
+       "actorRole": "customer",
+       "note": "Visit 2026-12-28 (morning), visit fee LKR 1,000",
+       "at": "2026-12-25T14:29:05.763Z"
+      },
+      {
+       "from": "visit_scheduled",
+       "to": "en_route",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:05.787Z"
+      },
+      {
+       "from": "en_route",
+       "to": "inspecting",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:05.809Z"
+      },
+      {
+       "from": "inspecting",
+       "to": "awaiting_customer_approval",
+       "actorRole": "technician",
+       "note": "Quotation v1: LKR 8,000",
+       "at": "2026-12-25T14:29:05.834Z"
+      }
+     ],
+     "reschedules": [],
+     "completions": [],
+     "disputeCaseId": null,
+     "allowed": {
+      "steps": [],
+      "submitQuotation": false,
+      "quotationIsPriceChange": false,
+      "decideQuotationId": "d8t6voqxYVZ6Cczu84cSFK3w",
+      "cancel": {
+       "reopensRequest": false,
+       "inspectionFeeDue": true
+      },
+      "requestReschedule": false,
+      "respondRescheduleId": null,
+      "withdrawRescheduleId": null,
+      "requestCompletion": false,
+      "withdrawCompletionId": null,
+      "answerCompletionId": null,
+      "decideCompletion": false
+     },
+     "stage": {
+      "index": 3,
+      "count": 8,
+      "label": "Final quotation",
+      "next": "Review the quotation. Paid work starts only after you approve it."
+     },
+     "stages": [
+      "Visit booked",
+      "On the way",
+      "Inspection",
+      "Final quotation",
+      "Job confirmed",
+      "Work in progress",
+      "Customer check",
+      "Completed"
+     ]
+    },
+    "request": {
+     "id": "Y04QlUymn3kAYTLIZmU4luYc",
+     "mode": "quote_visit",
+     "status": "assigned",
+     "title": "Shower pressure is very low",
+     "categoryName": "Plumbing",
+     "serviceName": "Leak detection and repair",
+     "city": "Kandy",
+     "district": "Kandy",
+     "urgency": "normal",
+     "preferredSchedule": {
+      "kind": "scheduled",
+      "date": "2026-12-27",
+      "timeSlot": "morning"
+     },
+     "attachmentCount": 0,
+     "bookingId": "J9Yjj60LUoQPGdD660Lf",
+     "bookingStatus": "awaiting_customer_approval",
+     "createdAt": "2026-12-25T14:29:05.706Z",
+     "categoryId": "plumbing",
+     "serviceId": "plumbing-leak-repair",
+     "subcategoryName": "Repairs",
+     "description": "Water collects under the kitchen sink within an hour. It started two days ago after the tap was changed.",
+     "measurements": null,
+     "siteConditions": null,
+     "address": {
+      "addressId": "b1yjVdhep7XvPLZZ9hU5",
+      "label": "Home",
+      "recipientName": "Nimal Perera",
+      "contactNumber": "+94771000001",
+      "houseOrBuilding": "No. 12",
+      "street": "Temple Road",
+      "city": "Kandy",
+      "district": "Kandy",
+      "postalCode": "20000",
+      "directions": "Blue gate, after the bakery",
+      "location": null
+     },
+     "accessInstructions": "Ring the bell at the blue gate.",
+     "attachments": [],
+     "cancellation": null,
+     "history": [
+      {
+       "from": null,
+       "to": "open",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:29:05.706Z"
+      },
+      {
+       "from": "open",
+       "to": "assigned",
+       "actorRole": "customer",
+       "note": "Offer selected",
+       "at": "2026-12-25T14:29:05.763Z"
+      }
+     ],
+     "expiresAt": "2027-01-01T14:29:05.705Z",
+     "selectedTechnicianId": "s0sRYxOQwCb4h47HeHHEigcDbB6p",
+     "canCancel": true
+    },
+    "updates": [
+     {
+      "id": "lO0g-P02eC0I4D25q_jIWxGl5Uo5",
+      "type": "message",
+      "title": "2 new messages from Tharindu Jayasinghe",
+      "body": "Yes, I can be there at nine.",
+      "link": "/customer/bookings/J9Yjj60LUoQPGdD660Lf#messages-Y04QlUymn3kAYTLIZmU4luYc_s0sRYxOQwCb4h47HeHHEigcDbB6p",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:06.500Z"
+     },
+     {
+      "id": "seko29LKXvT730DbuNqi",
+      "type": "quotation_received",
+      "title": "Your quotation is ready to approve",
+      "body": "Shower pressure is very low: LKR 8,000",
+      "link": "/customer/bookings/J9Yjj60LUoQPGdD660Lf",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.834Z"
+     },
+     {
+      "id": "Rr5vYonFzUqEjhBhs6Fy",
+      "type": "booking_status",
+      "title": "Your technician has arrived",
+      "body": "Shower pressure is very low",
+      "link": "/customer/bookings/J9Yjj60LUoQPGdD660Lf",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.809Z"
+     },
+     {
+      "id": "CbHYh1y7lsK5jbRo0FcF",
+      "type": "booking_status",
+      "title": "Your technician is on the way",
+      "body": "Shower pressure is very low",
+      "link": "/customer/bookings/J9Yjj60LUoQPGdD660Lf",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.787Z"
+     },
+     {
+      "id": "ACraa0Z1mQJrd3oMY940",
+      "type": "visit_confirmed",
+      "title": "Your visit with Tharindu Jayasinghe is booked",
+      "body": "Shower pressure is very low — Dec 28, 2026, Morning (8am – 12pm). Visit fee LKR 1,000.",
+      "link": "/customer/bookings/J9Yjj60LUoQPGdD660Lf",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.763Z"
+     },
+     {
+      "id": "33wPRTHOhZ2JECKloAsr",
+      "type": "request_offer",
+      "title": "New visit offer",
+      "body": "Tharindu Jayasinghe offered to visit for LKR 1,000: Shower pressure is very low",
+      "link": "/customer/requests/Y04QlUymn3kAYTLIZmU4luYc",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.734Z"
+     },
+     {
+      "id": "MH9oEsN4JzxUqGK43VUd",
+      "type": "request_submitted",
+      "title": "We've received your request",
+      "body": "Shower pressure is very low: technicians who cover your area can now offer a visit.",
+      "link": "/customer/requests/Y04QlUymn3kAYTLIZmU4luYc",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.706Z"
+     }
+    ],
+    "payment": {
+     "bookingId": "J9Yjj60LUoQPGdD660Lf",
+     "bookingStatus": "awaiting_customer_approval",
+     "environment": "test",
+     "status": "awaiting_completion",
+     "lines": [
+      {
+       "label": "Visit fee",
+       "amountLkr": 1000
+      }
+     ],
+     "totalLkr": 1000,
+     "paidOnlineLkr": 0,
+     "paidCashLkr": 0,
+     "refundedLkr": 0,
+     "chargedBackLkr": 0,
+     "balanceLkr": 1000,
+     "payable": {
+      "purpose": "visit_fee",
+      "amountLkr": 1000
+     },
+     "online": {
+      "available": true,
+      "maxLkr": 50000
+     },
+     "needsEmail": false,
+     "pendingCash": null,
+     "openCheckout": null,
+     "canRequestRefund": false,
+     "refunds": [],
+     "ledger": [],
+     "settlement": null
+    },
+    "review": null,
+    "cases": []
+   },
+   "customer/booking?id=itE6DIit3cAryaXGD0dH": {
+    "booking": {
+     "id": "itE6DIit3cAryaXGD0dH",
+     "requestId": "pScfNM6QtzPs35zd0PVhiIe_",
+     "mode": "quote_visit",
+     "status": "completed",
+     "title": "Water tank overflows at night",
+     "serviceName": "Leak detection and repair",
+     "city": "Kandy",
+     "district": "Kandy",
+     "inspectionFeeLkr": 1200,
+     "agreedTotalLkr": 8200,
+     "createdAt": "2026-12-25T14:29:05.917Z",
+     "updatedAt": "2026-12-25T14:59:54.041Z",
+     "customerId": "J0jsQ0TrCGcEraA9M3P7fbWn1CIr",
+     "technicianId": "VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+     "etaMinutes": null,
+     "scheduledVisit": {
+      "date": "2026-12-27",
+      "timeSlot": "morning"
+     },
+     "technicianMessage": null,
+     "visitConfirmedAt": "2026-12-25T14:29:05.917Z",
+     "enRouteAt": "2026-12-25T14:29:05.940Z",
+     "arrivedAt": "2026-12-25T14:29:05.963Z",
+     "confirmedAt": "2026-12-25T14:29:06.047Z",
+     "workStartedAt": "2026-12-25T14:29:06.069Z",
+     "completedAt": "2026-12-25T14:59:54.041Z",
+     "quotationCount": 1,
+     "acceptedQuotationId": "C42TW565CcoNMASljIK-Qs1K",
+     "conversationId": "pScfNM6QtzPs35zd0PVhiIe__VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+     "cancellation": null,
+     "payment": {
+      "status": "paid",
+      "visitFeeLkr": 1200,
+      "repairChargesLkr": 7000,
+      "totalDueLkr": 8200
+     },
+     "technician": {
+      "uid": "VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+      "displayName": "Priya Selvam",
+      "photoURL": null,
+      "phoneNumber": null,
+      "verified": true,
+      "approvedAt": "2026-12-25T14:29:03.928Z",
+      "yearsOfExperience": 8,
+      "skills": [
+       "PPR pipes",
+       "Water pumps",
+       "Bathroom fittings"
+      ],
+      "city": "Katugastota",
+      "district": "Kandy",
+      "ratingAverage": 4,
+      "ratingCount": 1,
+      "completedJobs": 2
+     },
+     "quotations": [
+      {
+       "id": "C42TW565CcoNMASljIK-Qs1K",
+       "status": "accepted",
+       "version": 1,
+       "mode": "quote_visit",
+       "technicianId": "VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+       "inspectionFindings": "The bottle trap under the sink is cracked and the waste joint leaks. The tap itself is fine.",
+       "lineItems": [
+        {
+         "kind": "labour",
+         "description": "Replace the trap and reseal the joints",
+         "quantity": 1,
+         "unitPriceLkr": 4500,
+         "amountLkr": 4500
+        },
+        {
+         "kind": "materials",
+         "description": "PVC bottle trap and sealant",
+         "quantity": 2,
+         "unitPriceLkr": 1250,
+         "amountLkr": 2500
+        }
+       ],
+       "labourLkr": 4500,
+       "materialsLkr": 2500,
+       "additionalLkr": 0,
+       "inspectionFeeLkr": 1200,
+       "totalLkr": 8200,
+       "estimatedDurationHours": 2,
+       "exclusions": null,
+       "assumptions": null,
+       "notes": "I'll bring the parts with me.",
+       "revisionOfQuotationId": null,
+       "revisionReason": null,
+       "differences": null,
+       "decisionReason": null,
+       "createdAt": "2026-12-25T14:29:05.988Z",
+       "validUntil": "2027-01-01T14:29:05.987Z",
+       "decidedAt": "2026-12-25T14:29:06.047Z",
+       "acceptedAt": "2026-12-25T14:29:06.047Z"
+      }
+     ],
+     "history": [
+      {
+       "from": null,
+       "to": "visit_scheduled",
+       "actorRole": "customer",
+       "note": "Visit 2026-12-27 (morning), visit fee LKR 1,200",
+       "at": "2026-12-25T14:29:05.917Z"
+      },
+      {
+       "from": "visit_scheduled",
+       "to": "en_route",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:05.940Z"
+      },
+      {
+       "from": "en_route",
+       "to": "inspecting",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:05.963Z"
+      },
+      {
+       "from": "inspecting",
+       "to": "awaiting_customer_approval",
+       "actorRole": "technician",
+       "note": "Quotation v1: LKR 8,200",
+       "at": "2026-12-25T14:29:05.988Z"
+      },
+      {
+       "from": "awaiting_customer_approval",
+       "to": "confirmed",
+       "actorRole": "customer",
+       "note": "Approved LKR 8,200",
+       "at": "2026-12-25T14:29:06.047Z"
+      },
+      {
+       "from": "confirmed",
+       "to": "work_in_progress",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:06.069Z"
+      },
+      {
+       "from": "work_in_progress",
+       "to": "completion_requested",
+       "actorRole": "technician",
+       "note": "Agreed price LKR 8,200",
+       "at": "2026-12-25T14:35:12.231Z"
+      },
+      {
+       "from": "completion_requested",
+       "to": "work_in_progress",
+       "actorRole": "technician",
+       "note": "The technician is still working on it",
+       "at": "2026-12-25T14:35:43.125Z"
+      },
+      {
+       "from": "work_in_progress",
+       "to": "completion_requested",
+       "actorRole": "technician",
+       "note": "Agreed price LKR 8,200",
+       "at": "2026-12-25T14:54:40.190Z"
+      },
+      {
+       "from": "completion_requested",
+       "to": "completed",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:59:54.041Z"
+      }
+     ],
+     "reschedules": [],
+     "completions": [
+      {
+       "id": "A51h7ZtJv00zxRNI3_qLQTBm",
+       "number": 2,
+       "status": "accepted",
+       "notes": "New trap fitted, joints sealed and tested.",
+       "agreedTotalLkr": 8200,
+       "photos": [
+        {
+         "kind": "before",
+         "name": "IMG_0012.jpg",
+         "contentType": "image/jpeg",
+         "sizeBytes": 34694,
+         "href": "/api/bookings/itE6DIit3cAryaXGD0dH/completions/A51h7ZtJv00zxRNI3_qLQTBm/0"
+        },
+        {
+         "kind": "after",
+         "name": "image_picker_8F2.jpg",
+         "contentType": "image/jpeg",
+         "sizeBytes": 27697,
+         "href": "/api/bookings/itE6DIit3cAryaXGD0dH/completions/A51h7ZtJv00zxRNI3_qLQTBm/1"
+        }
+       ],
+       "requestedAt": "2026-12-25T14:54:40.190Z",
+       "decidedAt": "2026-12-25T14:59:54.041Z",
+       "decidedByRole": "customer",
+       "decisionNote": null
+      },
+      {
+       "id": "9lx2t9p6SUn7ExQpsBlBoGbk",
+       "number": 1,
+       "status": "withdrawn",
+       "notes": "Replaced the cracked elbow joint and tested it.",
+       "agreedTotalLkr": 8200,
+       "photos": [],
+       "requestedAt": "2026-12-25T14:35:12.231Z",
+       "decidedAt": "2026-12-25T14:35:43.125Z",
+       "decidedByRole": "technician",
+       "decisionNote": null
+      }
+     ],
+     "disputeCaseId": null,
+     "allowed": {
+      "steps": [],
+      "submitQuotation": false,
+      "quotationIsPriceChange": true,
+      "decideQuotationId": null,
+      "cancel": null,
+      "requestReschedule": false,
+      "respondRescheduleId": null,
+      "withdrawRescheduleId": null,
+      "requestCompletion": false,
+      "withdrawCompletionId": null,
+      "answerCompletionId": null,
+      "decideCompletion": false
+     },
+     "stage": {
+      "index": 7,
+      "count": 8,
+      "label": "Completed",
+      "next": "The job is complete. See Payment below for anything left to pay."
+     },
+     "stages": [
+      "Visit booked",
+      "On the way",
+      "Inspection",
+      "Final quotation",
+      "Job confirmed",
+      "Work in progress",
+      "Customer check",
+      "Completed"
+     ]
+    },
+    "request": {
+     "id": "pScfNM6QtzPs35zd0PVhiIe_",
+     "mode": "quote_visit",
+     "status": "assigned",
+     "title": "Water tank overflows at night",
+     "categoryName": "Plumbing",
+     "serviceName": "Leak detection and repair",
+     "city": "Kandy",
+     "district": "Kandy",
+     "urgency": "normal",
+     "preferredSchedule": {
+      "kind": "scheduled",
+      "date": "2026-12-27",
+      "timeSlot": "morning"
+     },
+     "attachmentCount": 0,
+     "bookingId": "itE6DIit3cAryaXGD0dH",
+     "bookingStatus": "completed",
+     "createdAt": "2026-12-25T14:29:05.866Z",
+     "categoryId": "plumbing",
+     "serviceId": "plumbing-leak-repair",
+     "subcategoryName": "Repairs",
+     "description": "Water collects under the kitchen sink within an hour. It started two days ago after the tap was changed.",
+     "measurements": null,
+     "siteConditions": null,
+     "address": {
+      "addressId": "b1yjVdhep7XvPLZZ9hU5",
+      "label": "Home",
+      "recipientName": "Nimal Perera",
+      "contactNumber": "+94771000001",
+      "houseOrBuilding": "No. 12",
+      "street": "Temple Road",
+      "city": "Kandy",
+      "district": "Kandy",
+      "postalCode": "20000",
+      "directions": "Blue gate, after the bakery",
+      "location": null
+     },
+     "accessInstructions": "Ring the bell at the blue gate.",
+     "attachments": [],
+     "cancellation": null,
+     "history": [
+      {
+       "from": null,
+       "to": "open",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:29:05.866Z"
+      },
+      {
+       "from": "open",
+       "to": "assigned",
+       "actorRole": "customer",
+       "note": "Offer selected",
+       "at": "2026-12-25T14:29:05.917Z"
+      }
+     ],
+     "expiresAt": "2027-01-01T14:29:05.865Z",
+     "selectedTechnicianId": "VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+     "canCancel": true
+    },
+    "updates": [
+     {
+      "id": "A5iJLYTa2sQmzJvVHf9F",
+      "type": "payment",
+      "title": "Payment received: [Test] LKR 8,200",
+      "body": "Water tank overflows at night",
+      "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+      "read": false,
+      "createdAt": "2026-12-25T15:01:58.131Z"
+     },
+     {
+      "id": "qcP79VFzubZtLp2gq6k6",
+      "type": "completion_requested",
+      "title": "Please check your job again",
+      "body": "Water tank overflows at night: the technician says the work is done. Confirm it, or report a problem.",
+      "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+      "read": false,
+      "createdAt": "2026-12-25T14:54:40.190Z"
+     },
+     {
+      "id": "r7HLECCV5ilVM08dZbbc",
+      "type": "booking_status",
+      "title": "Your technician is still working on the job",
+      "body": "Water tank overflows at night",
+      "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+      "read": false,
+      "createdAt": "2026-12-25T14:35:43.125Z"
+     },
+     {
+      "id": "0lU6aRp2RBLnOQuN3pHY",
+      "type": "completion_requested",
+      "title": "Is your job finished?",
+      "body": "Water tank overflows at night: the technician says the work is done. Confirm it, or report a problem.",
+      "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+      "read": false,
+      "createdAt": "2026-12-25T14:35:12.231Z"
+     },
+     {
+      "id": "KIrt3GwMoQlB3hAD1eeN",
+      "type": "booking_status",
+      "title": "Work has started",
+      "body": "Water tank overflows at night",
+      "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:06.069Z"
+     },
+     {
+      "id": "XynwIcY8W2rqGVgTVwFp",
+      "type": "quotation_received",
+      "title": "Your quotation is ready to approve",
+      "body": "Water tank overflows at night: LKR 8,200",
+      "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.988Z"
+     },
+     {
+      "id": "OYL6dRE4vimVr5xiOxEP",
+      "type": "booking_status",
+      "title": "Your technician has arrived",
+      "body": "Water tank overflows at night",
+      "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.963Z"
+     },
+     {
+      "id": "OSyApKzfg2lQH4Jeptsm",
+      "type": "booking_status",
+      "title": "Your technician is on the way",
+      "body": "Water tank overflows at night",
+      "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.940Z"
+     },
+     {
+      "id": "RQwwDyX1QTMSBir57m9n",
+      "type": "visit_confirmed",
+      "title": "Your visit with Priya Selvam is booked",
+      "body": "Water tank overflows at night — Dec 27, 2026, Morning (8am – 12pm). Visit fee LKR 1,200.",
+      "link": "/customer/bookings/itE6DIit3cAryaXGD0dH",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.917Z"
+     },
+     {
+      "id": "uoVL6Tv4Moic0rPXlVhs",
+      "type": "request_offer",
+      "title": "New visit offer",
+      "body": "Priya Selvam offered to visit for LKR 1,200: Water tank overflows at night",
+      "link": "/customer/requests/pScfNM6QtzPs35zd0PVhiIe_",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.890Z"
+     }
+    ],
+    "payment": {
+     "bookingId": "itE6DIit3cAryaXGD0dH",
+     "bookingStatus": "completed",
+     "environment": "test",
+     "status": "paid",
+     "lines": [
+      {
+       "label": "Visit fee",
+       "amountLkr": 1200
+      },
+      {
+       "label": "Labour",
+       "amountLkr": 4500
+      },
+      {
+       "label": "Materials",
+       "amountLkr": 2500
+      }
+     ],
+     "totalLkr": 8200,
+     "paidOnlineLkr": 8200,
+     "paidCashLkr": 0,
+     "refundedLkr": 0,
+     "chargedBackLkr": 0,
+     "balanceLkr": 0,
+     "payable": null,
+     "online": {
+      "available": true,
+      "maxLkr": 50000
+     },
+     "needsEmail": false,
+     "pendingCash": null,
+     "openCheckout": null,
+     "canRequestRefund": true,
+     "refunds": [],
+     "ledger": [
+      {
+       "id": "payment_test_TEST8966917360E4E8F26A00E81C",
+       "type": "online_payment",
+       "amountLkr": 8200,
+       "effectLkr": 8200,
+       "environment": "test",
+       "reference": "TEST8966917360E4E8F26A00E81C",
+       "note": null,
+       "at": "2026-12-25T15:01:58.131Z"
+      }
+     ],
+     "settlement": null
+    },
+    "review": {
+     "review": {
+      "rating": 4,
+      "comment": "Neat work and a fair price.",
+      "status": "published",
+      "hiddenReason": null,
+      "createdAt": "2026-12-25T15:01:38.460Z",
+      "editableUntil": "2027-01-08T15:01:38.460Z",
+      "editsLeft": 2
+     },
+     "canReviewUntil": null
+    },
+    "cases": []
+   },
+   "customer/booking?id=Cv461OfgY6rq4acEEjTM": {
+    "booking": {
+     "id": "Cv461OfgY6rq4acEEjTM",
+     "requestId": "X_6dbLGSi390PDimxHPrV1ih",
+     "mode": "quote_visit",
+     "status": "completed",
+     "title": "Water pump keeps switching off",
+     "serviceName": "Leak detection and repair",
+     "city": "Kandy",
+     "district": "Kandy",
+     "inspectionFeeLkr": 1500,
+     "agreedTotalLkr": 8500,
+     "createdAt": "2026-12-25T14:29:05.064Z",
+     "updatedAt": "2026-12-25T14:29:05.332Z",
+     "customerId": "J0jsQ0TrCGcEraA9M3P7fbWn1CIr",
+     "technicianId": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+     "etaMinutes": null,
+     "scheduledVisit": {
+      "date": "2026-12-27",
+      "timeSlot": "morning"
+     },
+     "technicianMessage": null,
+     "visitConfirmedAt": "2026-12-25T14:29:05.064Z",
+     "enRouteAt": "2026-12-25T14:29:05.087Z",
+     "arrivedAt": "2026-12-25T14:29:05.110Z",
+     "confirmedAt": "2026-12-25T14:29:05.191Z",
+     "workStartedAt": "2026-12-25T14:29:05.213Z",
+     "completedAt": "2026-12-25T14:29:05.332Z",
+     "quotationCount": 1,
+     "acceptedQuotationId": "PK-wpUSmlRSM41-spe5aOPmv",
+     "conversationId": "X_6dbLGSi390PDimxHPrV1ih_dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+     "cancellation": null,
+     "payment": {
+      "status": "due",
+      "visitFeeLkr": 1500,
+      "repairChargesLkr": 7000,
+      "totalDueLkr": 8500
+     },
+     "technician": {
+      "uid": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+      "displayName": "Kamal Silva",
+      "photoURL": null,
+      "phoneNumber": null,
+      "verified": true,
+      "approvedAt": "2026-12-25T14:29:03.273Z",
+      "yearsOfExperience": 11,
+      "skills": [
+       "PPR pipes",
+       "Water pumps",
+       "Bathroom fittings"
+      ],
+      "city": "Kandy",
+      "district": "Kandy",
+      "ratingAverage": 5,
+      "ratingCount": 2,
+      "completedJobs": 2
+     },
+     "quotations": [
+      {
+       "id": "PK-wpUSmlRSM41-spe5aOPmv",
+       "status": "accepted",
+       "version": 1,
+       "mode": "quote_visit",
+       "technicianId": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+       "inspectionFindings": "The bottle trap under the sink is cracked and the waste joint leaks. The tap itself is fine.",
+       "lineItems": [
+        {
+         "kind": "labour",
+         "description": "Replace the trap and reseal the joints",
+         "quantity": 1,
+         "unitPriceLkr": 4500,
+         "amountLkr": 4500
+        },
+        {
+         "kind": "materials",
+         "description": "PVC bottle trap and sealant",
+         "quantity": 2,
+         "unitPriceLkr": 1250,
+         "amountLkr": 2500
+        }
+       ],
+       "labourLkr": 4500,
+       "materialsLkr": 2500,
+       "additionalLkr": 0,
+       "inspectionFeeLkr": 1500,
+       "totalLkr": 8500,
+       "estimatedDurationHours": 2,
+       "exclusions": null,
+       "assumptions": null,
+       "notes": "I'll bring the parts with me.",
+       "revisionOfQuotationId": null,
+       "revisionReason": null,
+       "differences": null,
+       "decisionReason": null,
+       "createdAt": "2026-12-25T14:29:05.131Z",
+       "validUntil": "2027-01-01T14:29:05.130Z",
+       "decidedAt": "2026-12-25T14:29:05.191Z",
+       "acceptedAt": "2026-12-25T14:29:05.191Z"
+      }
+     ],
+     "history": [
+      {
+       "from": null,
+       "to": "visit_scheduled",
+       "actorRole": "customer",
+       "note": "Visit 2026-12-27 (morning), visit fee LKR 1,500",
+       "at": "2026-12-25T14:29:05.064Z"
+      },
+      {
+       "from": "visit_scheduled",
+       "to": "en_route",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:05.087Z"
+      },
+      {
+       "from": "en_route",
+       "to": "inspecting",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:05.110Z"
+      },
+      {
+       "from": "inspecting",
+       "to": "awaiting_customer_approval",
+       "actorRole": "technician",
+       "note": "Quotation v1: LKR 8,500",
+       "at": "2026-12-25T14:29:05.131Z"
+      },
+      {
+       "from": "awaiting_customer_approval",
+       "to": "confirmed",
+       "actorRole": "customer",
+       "note": "Approved LKR 8,500",
+       "at": "2026-12-25T14:29:05.191Z"
+      },
+      {
+       "from": "confirmed",
+       "to": "work_in_progress",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:05.213Z"
+      },
+      {
+       "from": "work_in_progress",
+       "to": "completion_requested",
+       "actorRole": "technician",
+       "note": "Agreed price LKR 8,500",
+       "at": "2026-12-25T14:29:05.275Z"
+      },
+      {
+       "from": "completion_requested",
+       "to": "completed",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:29:05.332Z"
+      }
+     ],
+     "reschedules": [],
+     "completions": [
+      {
+       "id": "wLjs1xCujJTBKYyngfdiUNsZ",
+       "number": 1,
+       "status": "accepted",
+       "notes": "New trap fitted and tested with the sink full. No leaks after half an hour.",
+       "agreedTotalLkr": 8500,
+       "photos": [
+        {
+         "kind": "before",
+         "name": "before.jpg",
+         "contentType": "image/jpeg",
+         "sizeBytes": 25662,
+         "href": "/api/bookings/Cv461OfgY6rq4acEEjTM/completions/wLjs1xCujJTBKYyngfdiUNsZ/0"
+        },
+        {
+         "kind": "after",
+         "name": "after.jpg",
+         "contentType": "image/jpeg",
+         "sizeBytes": 26874,
+         "href": "/api/bookings/Cv461OfgY6rq4acEEjTM/completions/wLjs1xCujJTBKYyngfdiUNsZ/1"
+        }
+       ],
+       "requestedAt": "2026-12-25T14:29:05.275Z",
+       "decidedAt": "2026-12-25T14:29:05.332Z",
+       "decidedByRole": "customer",
+       "decisionNote": null
+      }
+     ],
+     "disputeCaseId": null,
+     "allowed": {
+      "steps": [],
+      "submitQuotation": false,
+      "quotationIsPriceChange": true,
+      "decideQuotationId": null,
+      "cancel": null,
+      "requestReschedule": false,
+      "respondRescheduleId": null,
+      "withdrawRescheduleId": null,
+      "requestCompletion": false,
+      "withdrawCompletionId": null,
+      "answerCompletionId": null,
+      "decideCompletion": false
+     },
+     "stage": {
+      "index": 7,
+      "count": 8,
+      "label": "Completed",
+      "next": "The job is complete. See Payment below for anything left to pay."
+     },
+     "stages": [
+      "Visit booked",
+      "On the way",
+      "Inspection",
+      "Final quotation",
+      "Job confirmed",
+      "Work in progress",
+      "Customer check",
+      "Completed"
+     ]
+    },
+    "request": {
+     "id": "X_6dbLGSi390PDimxHPrV1ih",
+     "mode": "quote_visit",
+     "status": "assigned",
+     "title": "Water pump keeps switching off",
+     "categoryName": "Plumbing",
+     "serviceName": "Leak detection and repair",
+     "city": "Kandy",
+     "district": "Kandy",
+     "urgency": "normal",
+     "preferredSchedule": {
+      "kind": "scheduled",
+      "date": "2026-12-27",
+      "timeSlot": "morning"
+     },
+     "attachmentCount": 0,
+     "bookingId": "Cv461OfgY6rq4acEEjTM",
+     "bookingStatus": "completed",
+     "createdAt": "2026-12-25T14:29:05.016Z",
+     "categoryId": "plumbing",
+     "serviceId": "plumbing-leak-repair",
+     "subcategoryName": "Repairs",
+     "description": "Water collects under the kitchen sink within an hour. It started two days ago after the tap was changed.",
+     "measurements": null,
+     "siteConditions": null,
+     "address": {
+      "addressId": "b1yjVdhep7XvPLZZ9hU5",
+      "label": "Home",
+      "recipientName": "Nimal Perera",
+      "contactNumber": "+94771000001",
+      "houseOrBuilding": "No. 12",
+      "street": "Temple Road",
+      "city": "Kandy",
+      "district": "Kandy",
+      "postalCode": "20000",
+      "directions": "Blue gate, after the bakery",
+      "location": null
+     },
+     "accessInstructions": "Ring the bell at the blue gate.",
+     "attachments": [],
+     "cancellation": null,
+     "history": [
+      {
+       "from": null,
+       "to": "open",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:29:05.016Z"
+      },
+      {
+       "from": "open",
+       "to": "assigned",
+       "actorRole": "customer",
+       "note": "Offer selected",
+       "at": "2026-12-25T14:29:05.064Z"
+      }
+     ],
+     "expiresAt": "2027-01-01T14:29:05.015Z",
+     "selectedTechnicianId": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+     "canCancel": true
+    },
+    "updates": [
+     {
+      "id": "dEPumEu1KZNm4sPUnLPB",
+      "type": "completion_requested",
+      "title": "Is your job finished?",
+      "body": "Water pump keeps switching off: the technician says the work is done. Confirm it, or report a problem.",
+      "link": "/customer/bookings/Cv461OfgY6rq4acEEjTM",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.275Z"
+     },
+     {
+      "id": "maOPrzFWRcp8eplggZQg",
+      "type": "booking_status",
+      "title": "Work has started",
+      "body": "Water pump keeps switching off",
+      "link": "/customer/bookings/Cv461OfgY6rq4acEEjTM",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.213Z"
+     },
+     {
+      "id": "iyxChQN9FejipdIWoXMQ",
+      "type": "quotation_received",
+      "title": "Your quotation is ready to approve",
+      "body": "Water pump keeps switching off: LKR 8,500",
+      "link": "/customer/bookings/Cv461OfgY6rq4acEEjTM",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.131Z"
+     },
+     {
+      "id": "bhJUE5OD7aWiheDnkuo4",
+      "type": "booking_status",
+      "title": "Your technician has arrived",
+      "body": "Water pump keeps switching off",
+      "link": "/customer/bookings/Cv461OfgY6rq4acEEjTM",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.110Z"
+     },
+     {
+      "id": "pv66tOwsBlWPfY5TlPbE",
+      "type": "booking_status",
+      "title": "Your technician is on the way",
+      "body": "Water pump keeps switching off",
+      "link": "/customer/bookings/Cv461OfgY6rq4acEEjTM",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.087Z"
+     },
+     {
+      "id": "NuiAkAKnbORFZ6HIPCax",
+      "type": "visit_confirmed",
+      "title": "Your visit with Kamal Silva is booked",
+      "body": "Water pump keeps switching off — Dec 27, 2026, Morning (8am – 12pm). Visit fee LKR 1,500.",
+      "link": "/customer/bookings/Cv461OfgY6rq4acEEjTM",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.064Z"
+     },
+     {
+      "id": "LkcocRqtO1ThjxuPBuGx",
+      "type": "request_offer",
+      "title": "New visit offer",
+      "body": "Kamal Silva offered to visit for LKR 1,500: Water pump keeps switching off",
+      "link": "/customer/requests/X_6dbLGSi390PDimxHPrV1ih",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.039Z"
+     },
+     {
+      "id": "2ugoSIOPZc2EB6tOGQuF",
+      "type": "request_submitted",
+      "title": "We've received your request",
+      "body": "Water pump keeps switching off: technicians who cover your area can now offer a visit.",
+      "link": "/customer/requests/X_6dbLGSi390PDimxHPrV1ih",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:05.016Z"
+     }
+    ],
+    "payment": {
+     "bookingId": "Cv461OfgY6rq4acEEjTM",
+     "bookingStatus": "completed",
+     "environment": "test",
+     "status": "due",
+     "lines": [
+      {
+       "label": "Visit fee",
+       "amountLkr": 1500
+      },
+      {
+       "label": "Labour",
+       "amountLkr": 4500
+      },
+      {
+       "label": "Materials",
+       "amountLkr": 2500
+      }
+     ],
+     "totalLkr": 8500,
+     "paidOnlineLkr": 0,
+     "paidCashLkr": 0,
+     "refundedLkr": 0,
+     "chargedBackLkr": 0,
+     "balanceLkr": 8500,
+     "payable": {
+      "purpose": "final_balance",
+      "amountLkr": 8500
+     },
+     "online": {
+      "available": true,
+      "maxLkr": 50000
+     },
+     "needsEmail": false,
+     "pendingCash": null,
+     "openCheckout": null,
+     "canRequestRefund": false,
+     "refunds": [],
+     "ledger": [],
+     "settlement": null
+    },
+    "review": {
+     "review": {
+      "rating": 5,
+      "comment": "Fixed the pump in an hour. Very tidy.",
+      "status": "published",
+      "hiddenReason": null,
+      "createdAt": "2026-12-25T14:29:05.358Z",
+      "editableUntil": "2027-01-08T14:29:05.358Z",
+      "editsLeft": 2
+     },
+     "canReviewUntil": null
+    },
+    "cases": []
+   },
+   "customer/technician?id=dsoaeIBXTWYcUBRuY4PUMucoIQIQ": {
+    "technician": {
+     "uid": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+     "displayName": "Kamal Silva",
+     "photoURL": null,
+     "approvedAt": "2026-12-25T14:29:03.273Z",
+     "bio": "Licensed plumber with eleven years fixing leaks, pumps and water heaters in homes around Kandy.",
+     "yearsOfExperience": 11,
+     "city": "Kandy",
+     "district": "Kandy",
+     "languages": [],
+     "skills": [
+      "PPR pipes",
+      "Water pumps",
+      "Bathroom fittings"
+     ],
+     "categoryIds": [
+      "plumbing",
+      "electrical"
+     ],
+     "servicesByCategory": {
+      "electrical": [
+       "electrical-fault-finding",
+       "electrical-socket-switch",
+       "electrical-lighting",
+       "electrical-db-board"
+      ],
+      "plumbing": [
+       "plumbing-leak-repair",
+       "plumbing-drain-unblocking",
+       "plumbing-tap-installation",
+       "plumbing-water-pump",
+       "plumbing-water-tank"
+      ]
+     },
+     "serviceDistricts": [
+      "Kandy",
+      "Matale"
+     ],
+     "travelRadiusKm": 25,
+     "baseVisitFeeLkr": 1500,
+     "qualifications": "NVQ Level 4",
+     "certifications": [],
+     "workingDays": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat",
+      "sun"
+     ],
+     "workingHours": {
+      "start": "07:00",
+      "end": "20:00"
+     },
+     "online": true,
+     "worksOnDate": null,
+     "ratingAverage": 5,
+     "ratingCount": 2,
+     "completedJobs": 2
+    },
+    "reviews": {
+     "rating": {
+      "average": 5,
+      "count": 2,
+      "counts": [
+       0,
+       0,
+       0,
+       0,
+       2
+      ]
+     },
+     "page": {
+      "items": [
+       {
+        "id": "Cv461OfgY6rq4acEEjTM",
+        "rating": 5,
+        "comment": "Fixed the pump in an hour. Very tidy.",
+        "customerFirstName": "Nimal",
+        "serviceName": "Leak detection and repair",
+        "edited": false,
+        "createdAt": "2026-12-25T14:29:05.358Z",
+        "reported": false
+       },
+       {
+        "id": "3XgUkxbTMhEGE4B648iT",
+        "rating": 5,
+        "comment": "Came on time and explained everything before starting.",
+        "customerFirstName": "Dilini",
+        "serviceName": "Leak detection and repair",
+        "edited": false,
+        "createdAt": "2026-12-25T14:29:04.610Z",
+        "reported": false
+       }
+      ],
+      "nextAfter": null,
+      "partial": false
+     }
+    }
+   },
+   "customer/compare?id=dsoaeIBXTWYcUBRuY4PUMucoIQIQ&id=VQ5JOQnriHp3CfpGPdFvSnqsAFp0": [
+    {
+     "uid": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+     "displayName": "Kamal Silva",
+     "photoURL": null,
+     "approvedAt": "2026-12-25T14:29:03.273Z",
+     "bio": "Licensed plumber with eleven years fixing leaks, pumps and water heaters in homes around Kandy.",
+     "yearsOfExperience": 11,
+     "city": "Kandy",
+     "district": "Kandy",
+     "languages": [],
+     "skills": [
+      "PPR pipes",
+      "Water pumps",
+      "Bathroom fittings"
+     ],
+     "categoryIds": [
+      "plumbing",
+      "electrical"
+     ],
+     "servicesByCategory": {
+      "electrical": [
+       "electrical-fault-finding",
+       "electrical-socket-switch",
+       "electrical-lighting",
+       "electrical-db-board"
+      ],
+      "plumbing": [
+       "plumbing-leak-repair",
+       "plumbing-drain-unblocking",
+       "plumbing-tap-installation",
+       "plumbing-water-pump",
+       "plumbing-water-tank"
+      ]
+     },
+     "serviceDistricts": [
+      "Kandy",
+      "Matale"
+     ],
+     "travelRadiusKm": 25,
+     "baseVisitFeeLkr": 1500,
+     "qualifications": "NVQ Level 4",
+     "certifications": [],
+     "workingDays": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat",
+      "sun"
+     ],
+     "workingHours": {
+      "start": "07:00",
+      "end": "20:00"
+     },
+     "online": true,
+     "worksOnDate": null,
+     "ratingAverage": 5,
+     "ratingCount": 2,
+     "completedJobs": 2
+    },
+    {
+     "uid": "VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+     "displayName": "Priya Selvam",
+     "photoURL": null,
+     "approvedAt": "2026-12-25T14:29:03.928Z",
+     "bio": "Plumbing and air conditioning for homes and small shops. I explain the work and the price before I start.",
+     "yearsOfExperience": 8,
+     "city": "Katugastota",
+     "district": "Kandy",
+     "languages": [
+      "sinhala",
+      "tamil"
+     ],
+     "skills": [
+      "PPR pipes",
+      "Water pumps",
+      "Bathroom fittings"
+     ],
+     "categoryIds": [
+      "plumbing",
+      "air-conditioning"
+     ],
+     "servicesByCategory": {
+      "air-conditioning": [
+       "ac-general-service",
+       "ac-gas-refill",
+       "ac-repair",
+       "ac-installation"
+      ],
+      "plumbing": [
+       "plumbing-leak-repair",
+       "plumbing-drain-unblocking",
+       "plumbing-tap-installation",
+       "plumbing-water-pump",
+       "plumbing-water-tank"
+      ]
+     },
+     "serviceDistricts": [
+      "Kandy",
+      "Matale"
+     ],
+     "travelRadiusKm": 25,
+     "baseVisitFeeLkr": 1200,
+     "qualifications": "NVQ Level 4",
+     "certifications": [
+      {
+       "name": "NVQ Plumbing Level 4",
+       "issuer": "VTA Kandy",
+       "year": 2019
+      }
+     ],
+     "workingDays": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+     ],
+     "workingHours": {
+      "start": "07:00",
+      "end": "20:00"
+     },
+     "online": false,
+     "worksOnDate": null,
+     "ratingAverage": 4,
+     "ratingCount": 1,
+     "completedJobs": 2
+    }
+   ],
+   "customer/payment?id=HC8966917360E4E8F26A00E81C": {
+    "id": "HC8966917360E4E8F26A00E81C",
+    "bookingId": "itE6DIit3cAryaXGD0dH",
+    "title": "Water tank overflows at night",
+    "environment": "test",
+    "purpose": "final_balance",
+    "amountLkr": 8200,
+    "refundedLkr": 0,
+    "status": "successful",
+    "providerPending": false,
+    "providerPaymentId": "TEST8966917360E4E8F26A00E81C",
+    "createdAt": "2026-12-25T15:01:42.210Z",
+    "completedAt": "2026-12-25T15:01:58.131Z"
+   },
+   "conversation?id=Y04QlUymn3kAYTLIZmU4luYc_s0sRYxOQwCb4h47HeHHEigcDbB6p": {
+    "id": "Y04QlUymn3kAYTLIZmU4luYc_s0sRYxOQwCb4h47HeHHEigcDbB6p",
+    "viewerUid": "J0jsQ0TrCGcEraA9M3P7fbWn1CIr",
+    "viewerRole": "customer",
+    "messages": [
+     {
+      "id": "WlSvD3hYk3gbhznT8ZS-zeP1",
+      "mine": false,
+      "sender": "technician",
+      "body": "Hello, I've sent the quotation. The parts are in stock in Kandy.",
+      "attachments": [],
+      "at": "2026-12-25T14:29:06.436Z"
+     },
+     {
+      "id": "K-Rush0pfYpIfFKQmvK-nbFQ",
+      "mine": true,
+      "sender": "customer",
+      "body": "Thank you. Can you come before ten?",
+      "attachments": [],
+      "at": "2026-12-25T14:29:06.467Z"
+     },
+     {
+      "id": "GTfWR0dUevmHzF7KK_i7mbua",
+      "mine": false,
+      "sender": "technician",
+      "body": "Yes, I can be there at nine.",
+      "attachments": [],
+      "at": "2026-12-25T14:29:06.500Z"
+     }
+    ],
+    "posting": {
+     "canPost": true
+    },
+    "blockedByMe": false,
+    "unread": true,
+    "reported": false,
+    "requestId": "Y04QlUymn3kAYTLIZmU4luYc",
+    "bookingId": "J9Yjj60LUoQPGdD660Lf",
+    "title": "Shower pressure is very low",
+    "other": {
+     "name": "Tharindu Jayasinghe",
+     "photoURL": null
+    }
+   },
+   "customer/case?id=fRE7XgEtXVaWxCunqHYOvFDu": {
+    "id": "fRE7XgEtXVaWxCunqHYOvFDu",
+    "kind": "completion_dispute",
+    "category": "work",
+    "status": "open",
+    "title": "Leak under the wash basin",
+    "bookingId": "TkANmDUPQXkvM2JwZnzV",
+    "resolution": null,
+    "createdAt": "2026-12-25T14:46:30.779Z",
+    "updatedAt": "2026-12-25T14:46:30.779Z",
+    "description": "The joint still leaks a little when the tap is open.",
+    "bookingStatus": "completion_disputed",
+    "resolutionNote": null,
+    "resolvedAt": null,
+    "events": [
+     {
+      "id": "Gsr7P3JuTkI_9EQczRKmO5HF",
+      "type": "opened",
+      "by": "you",
+      "from": null,
+      "to": "open",
+      "body": "The joint still leaks a little when the tap is open.",
+      "attachments": [],
+      "at": "2026-12-25T14:46:30.779Z"
+     }
+    ],
+    "allowed": {
+     "reply": true,
+     "withdraw": false
+    }
+   }
+  }
+ },
+ "dilini": {
+  "session": {
+   "user": {
+    "uid": "kajN8amtCHkc6TP2vRDBMrcCB4wb",
+    "email": "dilini@example.com",
+    "emailVerified": true,
+    "role": "customer",
+    "displayName": "Dilini Fernando",
+    "phoneNumber": "+94771000002",
+    "photoURL": null
+   },
+   "applicationStatus": null,
+   "unread": 29,
+   "language": "en",
+   "refreshToken": false
+  },
+  "screens": {
+   "customer/booking?id=3XgUkxbTMhEGE4B648iT": {
+    "booking": {
+     "id": "3XgUkxbTMhEGE4B648iT",
+     "requestId": "kfuAuwh_fAa21BTaxWwz0ETX",
+     "mode": "quote_visit",
+     "status": "completed",
+     "title": "Blocked drain in the kitchen",
+     "serviceName": "Leak detection and repair",
+     "city": "Kandy",
+     "district": "Kandy",
+     "inspectionFeeLkr": 1500,
+     "agreedTotalLkr": 8500,
+     "createdAt": "2026-12-25T14:29:04.279Z",
+     "updatedAt": "2026-12-25T14:29:04.581Z",
+     "customerId": "kajN8amtCHkc6TP2vRDBMrcCB4wb",
+     "technicianId": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+     "etaMinutes": null,
+     "scheduledVisit": {
+      "date": "2026-12-26",
+      "timeSlot": "morning"
+     },
+     "technicianMessage": null,
+     "visitConfirmedAt": "2026-12-25T14:29:04.279Z",
+     "enRouteAt": "2026-12-25T14:29:04.310Z",
+     "arrivedAt": "2026-12-25T14:29:04.339Z",
+     "confirmedAt": "2026-12-25T14:29:04.426Z",
+     "workStartedAt": "2026-12-25T14:29:04.450Z",
+     "completedAt": "2026-12-25T14:29:04.581Z",
+     "quotationCount": 1,
+     "acceptedQuotationId": "gF9V_0h4FW07x0wJbacFBs9k",
+     "conversationId": "kfuAuwh_fAa21BTaxWwz0ETX_dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+     "cancellation": null,
+     "payment": {
+      "status": "due",
+      "visitFeeLkr": 1500,
+      "repairChargesLkr": 7000,
+      "totalDueLkr": 8500
+     },
+     "technician": {
+      "uid": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+      "displayName": "Kamal Silva",
+      "photoURL": null,
+      "phoneNumber": null,
+      "verified": true,
+      "approvedAt": "2026-12-25T14:29:03.273Z",
+      "yearsOfExperience": 11,
+      "skills": [
+       "PPR pipes",
+       "Water pumps",
+       "Bathroom fittings"
+      ],
+      "city": "Kandy",
+      "district": "Kandy",
+      "ratingAverage": 5,
+      "ratingCount": 2,
+      "completedJobs": 2
+     },
+     "quotations": [
+      {
+       "id": "gF9V_0h4FW07x0wJbacFBs9k",
+       "status": "accepted",
+       "version": 1,
+       "mode": "quote_visit",
+       "technicianId": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+       "inspectionFindings": "The bottle trap under the sink is cracked and the waste joint leaks. The tap itself is fine.",
+       "lineItems": [
+        {
+         "kind": "labour",
+         "description": "Replace the trap and reseal the joints",
+         "quantity": 1,
+         "unitPriceLkr": 4500,
+         "amountLkr": 4500
+        },
+        {
+         "kind": "materials",
+         "description": "PVC bottle trap and sealant",
+         "quantity": 2,
+         "unitPriceLkr": 1250,
+         "amountLkr": 2500
+        }
+       ],
+       "labourLkr": 4500,
+       "materialsLkr": 2500,
+       "additionalLkr": 0,
+       "inspectionFeeLkr": 1500,
+       "totalLkr": 8500,
+       "estimatedDurationHours": 2,
+       "exclusions": null,
+       "assumptions": null,
+       "notes": "I'll bring the parts with me.",
+       "revisionOfQuotationId": null,
+       "revisionReason": null,
+       "differences": null,
+       "decisionReason": null,
+       "createdAt": "2026-12-25T14:29:04.364Z",
+       "validUntil": "2027-01-01T14:29:04.363Z",
+       "decidedAt": "2026-12-25T14:29:04.426Z",
+       "acceptedAt": "2026-12-25T14:29:04.426Z"
+      }
+     ],
+     "history": [
+      {
+       "from": null,
+       "to": "visit_scheduled",
+       "actorRole": "customer",
+       "note": "Visit 2026-12-26 (morning), visit fee LKR 1,500",
+       "at": "2026-12-25T14:29:04.279Z"
+      },
+      {
+       "from": "visit_scheduled",
+       "to": "en_route",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:04.310Z"
+      },
+      {
+       "from": "en_route",
+       "to": "inspecting",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:04.339Z"
+      },
+      {
+       "from": "inspecting",
+       "to": "awaiting_customer_approval",
+       "actorRole": "technician",
+       "note": "Quotation v1: LKR 8,500",
+       "at": "2026-12-25T14:29:04.364Z"
+      },
+      {
+       "from": "awaiting_customer_approval",
+       "to": "confirmed",
+       "actorRole": "customer",
+       "note": "Approved LKR 8,500",
+       "at": "2026-12-25T14:29:04.426Z"
+      },
+      {
+       "from": "confirmed",
+       "to": "work_in_progress",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:04.450Z"
+      },
+      {
+       "from": "work_in_progress",
+       "to": "completion_requested",
+       "actorRole": "technician",
+       "note": "Agreed price LKR 8,500",
+       "at": "2026-12-25T14:29:04.516Z"
+      },
+      {
+       "from": "completion_requested",
+       "to": "completed",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:29:04.581Z"
+      }
+     ],
+     "reschedules": [],
+     "completions": [
+      {
+       "id": "rTNr0cFqtK3ay0oCdZFGpTY7",
+       "number": 1,
+       "status": "accepted",
+       "notes": "New trap fitted and tested with the sink full. No leaks after half an hour.",
+       "agreedTotalLkr": 8500,
+       "photos": [
+        {
+         "kind": "before",
+         "name": "before.jpg",
+         "contentType": "image/jpeg",
+         "sizeBytes": 25662,
+         "href": "/api/bookings/3XgUkxbTMhEGE4B648iT/completions/rTNr0cFqtK3ay0oCdZFGpTY7/0"
+        },
+        {
+         "kind": "after",
+         "name": "after.jpg",
+         "contentType": "image/jpeg",
+         "sizeBytes": 26874,
+         "href": "/api/bookings/3XgUkxbTMhEGE4B648iT/completions/rTNr0cFqtK3ay0oCdZFGpTY7/1"
+        }
+       ],
+       "requestedAt": "2026-12-25T14:29:04.516Z",
+       "decidedAt": "2026-12-25T14:29:04.581Z",
+       "decidedByRole": "customer",
+       "decisionNote": null
+      }
+     ],
+     "disputeCaseId": null,
+     "allowed": {
+      "steps": [],
+      "submitQuotation": false,
+      "quotationIsPriceChange": true,
+      "decideQuotationId": null,
+      "cancel": null,
+      "requestReschedule": false,
+      "respondRescheduleId": null,
+      "withdrawRescheduleId": null,
+      "requestCompletion": false,
+      "withdrawCompletionId": null,
+      "answerCompletionId": null,
+      "decideCompletion": false
+     },
+     "stage": {
+      "index": 7,
+      "count": 8,
+      "label": "Completed",
+      "next": "The job is complete. See Payment below for anything left to pay."
+     },
+     "stages": [
+      "Visit booked",
+      "On the way",
+      "Inspection",
+      "Final quotation",
+      "Job confirmed",
+      "Work in progress",
+      "Customer check",
+      "Completed"
+     ]
+    },
+    "request": {
+     "id": "kfuAuwh_fAa21BTaxWwz0ETX",
+     "mode": "quote_visit",
+     "status": "assigned",
+     "title": "Blocked drain in the kitchen",
+     "categoryName": "Plumbing",
+     "serviceName": "Leak detection and repair",
+     "city": "Kandy",
+     "district": "Kandy",
+     "urgency": "normal",
+     "preferredSchedule": {
+      "kind": "scheduled",
+      "date": "2026-12-27",
+      "timeSlot": "morning"
+     },
+     "attachmentCount": 0,
+     "bookingId": "3XgUkxbTMhEGE4B648iT",
+     "bookingStatus": "completed",
+     "createdAt": "2026-12-25T14:29:04.230Z",
+     "categoryId": "plumbing",
+     "serviceId": "plumbing-leak-repair",
+     "subcategoryName": "Repairs",
+     "description": "Water collects under the kitchen sink within an hour. It started two days ago after the tap was changed.",
+     "measurements": null,
+     "siteConditions": null,
+     "address": {
+      "addressId": "QzB88kyWT1QVVQIEspLk",
+      "label": "Home",
+      "recipientName": "Dilini Fernando",
+      "contactNumber": "+94771000002",
+      "houseOrBuilding": "No. 12",
+      "street": "Peradeniya Road",
+      "city": "Kandy",
+      "district": "Kandy",
+      "postalCode": "20000",
+      "directions": "Blue gate, after the bakery",
+      "location": null
+     },
+     "accessInstructions": "Ring the bell at the blue gate.",
+     "attachments": [],
+     "cancellation": null,
+     "history": [
+      {
+       "from": null,
+       "to": "open",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:29:04.230Z"
+      },
+      {
+       "from": "open",
+       "to": "assigned",
+       "actorRole": "customer",
+       "note": "Offer selected",
+       "at": "2026-12-25T14:29:04.279Z"
+      }
+     ],
+     "expiresAt": "2027-01-01T14:29:04.229Z",
+     "selectedTechnicianId": "dsoaeIBXTWYcUBRuY4PUMucoIQIQ",
+     "canCancel": true
+    },
+    "updates": [
+     {
+      "id": "F4yWcGIHPGJcbkuT6X7R",
+      "type": "completion_requested",
+      "title": "Is your job finished?",
+      "body": "Blocked drain in the kitchen: the technician says the work is done. Confirm it, or report a problem.",
+      "link": "/customer/bookings/3XgUkxbTMhEGE4B648iT",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.516Z"
+     },
+     {
+      "id": "OLyWgmqVCtYhlq1eA4pt",
+      "type": "booking_status",
+      "title": "Work has started",
+      "body": "Blocked drain in the kitchen",
+      "link": "/customer/bookings/3XgUkxbTMhEGE4B648iT",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.450Z"
+     },
+     {
+      "id": "76YOkHg3uB1yq30idrMc",
+      "type": "quotation_received",
+      "title": "Your quotation is ready to approve",
+      "body": "Blocked drain in the kitchen: LKR 8,500",
+      "link": "/customer/bookings/3XgUkxbTMhEGE4B648iT",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.364Z"
+     },
+     {
+      "id": "aEQZqsvyLWEXcK6jqQAT",
+      "type": "booking_status",
+      "title": "Your technician has arrived",
+      "body": "Blocked drain in the kitchen",
+      "link": "/customer/bookings/3XgUkxbTMhEGE4B648iT",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.339Z"
+     },
+     {
+      "id": "vFHbyqjcb59tt6GMWOYz",
+      "type": "booking_status",
+      "title": "Your technician is on the way",
+      "body": "Blocked drain in the kitchen",
+      "link": "/customer/bookings/3XgUkxbTMhEGE4B648iT",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.310Z"
+     },
+     {
+      "id": "bdWfzyQjH4l4AlDzqMAs",
+      "type": "visit_confirmed",
+      "title": "Your visit with Kamal Silva is booked",
+      "body": "Blocked drain in the kitchen — Dec 26, 2026, Morning (8am – 12pm). Visit fee LKR 1,500.",
+      "link": "/customer/bookings/3XgUkxbTMhEGE4B648iT",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.279Z"
+     },
+     {
+      "id": "nHlrrx2AO1uCkuwSGD4w",
+      "type": "request_offer",
+      "title": "New visit offer",
+      "body": "Kamal Silva offered to visit for LKR 1,500: Blocked drain in the kitchen",
+      "link": "/customer/requests/kfuAuwh_fAa21BTaxWwz0ETX",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.255Z"
+     },
+     {
+      "id": "1Z03eX2VhFNuXPmgxYTl",
+      "type": "request_submitted",
+      "title": "We've received your request",
+      "body": "Blocked drain in the kitchen: technicians who cover your area can now offer a visit.",
+      "link": "/customer/requests/kfuAuwh_fAa21BTaxWwz0ETX",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.230Z"
+     }
+    ],
+    "payment": {
+     "bookingId": "3XgUkxbTMhEGE4B648iT",
+     "bookingStatus": "completed",
+     "environment": "test",
+     "status": "due",
+     "lines": [
+      {
+       "label": "Visit fee",
+       "amountLkr": 1500
+      },
+      {
+       "label": "Labour",
+       "amountLkr": 4500
+      },
+      {
+       "label": "Materials",
+       "amountLkr": 2500
+      }
+     ],
+     "totalLkr": 8500,
+     "paidOnlineLkr": 0,
+     "paidCashLkr": 0,
+     "refundedLkr": 0,
+     "chargedBackLkr": 0,
+     "balanceLkr": 8500,
+     "payable": {
+      "purpose": "final_balance",
+      "amountLkr": 8500
+     },
+     "online": {
+      "available": true,
+      "maxLkr": 50000
+     },
+     "needsEmail": false,
+     "pendingCash": null,
+     "openCheckout": null,
+     "canRequestRefund": false,
+     "refunds": [],
+     "ledger": [],
+     "settlement": null
+    },
+    "review": {
+     "review": {
+      "rating": 5,
+      "comment": "Came on time and explained everything before starting.",
+      "status": "published",
+      "hiddenReason": null,
+      "createdAt": "2026-12-25T14:29:04.610Z",
+      "editableUntil": "2027-01-08T14:29:04.610Z",
+      "editsLeft": 2
+     },
+     "canReviewUntil": null
+    },
+    "cases": []
+   },
+   "customer/booking?id=Zu4dsjPDtAUMZkcp2oXT": {
+    "booking": {
+     "id": "Zu4dsjPDtAUMZkcp2oXT",
+     "requestId": "EcHus3eNWg34u8pZ4sAH8SZO",
+     "mode": "quote_visit",
+     "status": "completed",
+     "title": "Bathroom tap drips all night",
+     "serviceName": "Leak detection and repair",
+     "city": "Kandy",
+     "district": "Kandy",
+     "inspectionFeeLkr": 1500,
+     "agreedTotalLkr": 8500,
+     "createdAt": "2026-12-25T14:29:04.693Z",
+     "updatedAt": "2026-12-25T14:29:04.963Z",
+     "customerId": "kajN8amtCHkc6TP2vRDBMrcCB4wb",
+     "technicianId": "s0sRYxOQwCb4h47HeHHEigcDbB6p",
+     "etaMinutes": null,
+     "scheduledVisit": {
+      "date": "2026-12-26",
+      "timeSlot": "morning"
+     },
+     "technicianMessage": null,
+     "visitConfirmedAt": "2026-12-25T14:29:04.693Z",
+     "enRouteAt": "2026-12-25T14:29:04.715Z",
+     "arrivedAt": "2026-12-25T14:29:04.738Z",
+     "confirmedAt": "2026-12-25T14:29:04.812Z",
+     "workStartedAt": "2026-12-25T14:29:04.832Z",
+     "completedAt": "2026-12-25T14:29:04.963Z",
+     "quotationCount": 1,
+     "acceptedQuotationId": "6hB5qLYJop4To9XqYkC75Dd_",
+     "conversationId": "EcHus3eNWg34u8pZ4sAH8SZO_s0sRYxOQwCb4h47HeHHEigcDbB6p",
+     "cancellation": null,
+     "payment": {
+      "status": "due",
+      "visitFeeLkr": 1500,
+      "repairChargesLkr": 7000,
+      "totalDueLkr": 8500
+     },
+     "technician": {
+      "uid": "s0sRYxOQwCb4h47HeHHEigcDbB6p",
+      "displayName": "Tharindu Jayasinghe",
+      "photoURL": null,
+      "phoneNumber": null,
+      "verified": true,
+      "approvedAt": "2026-12-25T14:29:03.631Z",
+      "yearsOfExperience": 6,
+      "skills": [
+       "PPR pipes",
+       "Water pumps",
+       "Bathroom fittings"
+      ],
+      "city": "Peradeniya",
+      "district": "Kandy",
+      "ratingAverage": 4,
+      "ratingCount": 1,
+      "completedJobs": 1
+     },
+     "quotations": [
+      {
+       "id": "6hB5qLYJop4To9XqYkC75Dd_",
+       "status": "accepted",
+       "version": 1,
+       "mode": "quote_visit",
+       "technicianId": "s0sRYxOQwCb4h47HeHHEigcDbB6p",
+       "inspectionFindings": "The bottle trap under the sink is cracked and the waste joint leaks. The tap itself is fine.",
+       "lineItems": [
+        {
+         "kind": "labour",
+         "description": "Replace the trap and reseal the joints",
+         "quantity": 1,
+         "unitPriceLkr": 4500,
+         "amountLkr": 4500
+        },
+        {
+         "kind": "materials",
+         "description": "PVC bottle trap and sealant",
+         "quantity": 2,
+         "unitPriceLkr": 1250,
+         "amountLkr": 2500
+        }
+       ],
+       "labourLkr": 4500,
+       "materialsLkr": 2500,
+       "additionalLkr": 0,
+       "inspectionFeeLkr": 1500,
+       "totalLkr": 8500,
+       "estimatedDurationHours": 2,
+       "exclusions": null,
+       "assumptions": null,
+       "notes": "I'll bring the parts with me.",
+       "revisionOfQuotationId": null,
+       "revisionReason": null,
+       "differences": null,
+       "decisionReason": null,
+       "createdAt": "2026-12-25T14:29:04.761Z",
+       "validUntil": "2027-01-01T14:29:04.760Z",
+       "decidedAt": "2026-12-25T14:29:04.812Z",
+       "acceptedAt": "2026-12-25T14:29:04.812Z"
+      }
+     ],
+     "history": [
+      {
+       "from": null,
+       "to": "visit_scheduled",
+       "actorRole": "customer",
+       "note": "Visit 2026-12-26 (morning), visit fee LKR 1,500",
+       "at": "2026-12-25T14:29:04.693Z"
+      },
+      {
+       "from": "visit_scheduled",
+       "to": "en_route",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:04.715Z"
+      },
+      {
+       "from": "en_route",
+       "to": "inspecting",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:04.738Z"
+      },
+      {
+       "from": "inspecting",
+       "to": "awaiting_customer_approval",
+       "actorRole": "technician",
+       "note": "Quotation v1: LKR 8,500",
+       "at": "2026-12-25T14:29:04.761Z"
+      },
+      {
+       "from": "awaiting_customer_approval",
+       "to": "confirmed",
+       "actorRole": "customer",
+       "note": "Approved LKR 8,500",
+       "at": "2026-12-25T14:29:04.812Z"
+      },
+      {
+       "from": "confirmed",
+       "to": "work_in_progress",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:29:04.832Z"
+      },
+      {
+       "from": "work_in_progress",
+       "to": "completion_requested",
+       "actorRole": "technician",
+       "note": "Agreed price LKR 8,500",
+       "at": "2026-12-25T14:29:04.903Z"
+      },
+      {
+       "from": "completion_requested",
+       "to": "completed",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:29:04.963Z"
+      }
+     ],
+     "reschedules": [],
+     "completions": [
+      {
+       "id": "DhCY7w7hrl42FmIfxbegKAhe",
+       "number": 1,
+       "status": "accepted",
+       "notes": "New trap fitted and tested with the sink full. No leaks after half an hour.",
+       "agreedTotalLkr": 8500,
+       "photos": [
+        {
+         "kind": "before",
+         "name": "before.jpg",
+         "contentType": "image/jpeg",
+         "sizeBytes": 25662,
+         "href": "/api/bookings/Zu4dsjPDtAUMZkcp2oXT/completions/DhCY7w7hrl42FmIfxbegKAhe/0"
+        },
+        {
+         "kind": "after",
+         "name": "after.jpg",
+         "contentType": "image/jpeg",
+         "sizeBytes": 26874,
+         "href": "/api/bookings/Zu4dsjPDtAUMZkcp2oXT/completions/DhCY7w7hrl42FmIfxbegKAhe/1"
+        }
+       ],
+       "requestedAt": "2026-12-25T14:29:04.903Z",
+       "decidedAt": "2026-12-25T14:29:04.963Z",
+       "decidedByRole": "customer",
+       "decisionNote": null
+      }
+     ],
+     "disputeCaseId": null,
+     "allowed": {
+      "steps": [],
+      "submitQuotation": false,
+      "quotationIsPriceChange": true,
+      "decideQuotationId": null,
+      "cancel": null,
+      "requestReschedule": false,
+      "respondRescheduleId": null,
+      "withdrawRescheduleId": null,
+      "requestCompletion": false,
+      "withdrawCompletionId": null,
+      "answerCompletionId": null,
+      "decideCompletion": false
+     },
+     "stage": {
+      "index": 7,
+      "count": 8,
+      "label": "Completed",
+      "next": "The job is complete. See Payment below for anything left to pay."
+     },
+     "stages": [
+      "Visit booked",
+      "On the way",
+      "Inspection",
+      "Final quotation",
+      "Job confirmed",
+      "Work in progress",
+      "Customer check",
+      "Completed"
+     ]
+    },
+    "request": {
+     "id": "EcHus3eNWg34u8pZ4sAH8SZO",
+     "mode": "quote_visit",
+     "status": "assigned",
+     "title": "Bathroom tap drips all night",
+     "categoryName": "Plumbing",
+     "serviceName": "Leak detection and repair",
+     "city": "Kandy",
+     "district": "Kandy",
+     "urgency": "normal",
+     "preferredSchedule": {
+      "kind": "scheduled",
+      "date": "2026-12-27",
+      "timeSlot": "morning"
+     },
+     "attachmentCount": 0,
+     "bookingId": "Zu4dsjPDtAUMZkcp2oXT",
+     "bookingStatus": "completed",
+     "createdAt": "2026-12-25T14:29:04.642Z",
+     "categoryId": "plumbing",
+     "serviceId": "plumbing-leak-repair",
+     "subcategoryName": "Repairs",
+     "description": "Water collects under the kitchen sink within an hour. It started two days ago after the tap was changed.",
+     "measurements": null,
+     "siteConditions": null,
+     "address": {
+      "addressId": "QzB88kyWT1QVVQIEspLk",
+      "label": "Home",
+      "recipientName": "Dilini Fernando",
+      "contactNumber": "+94771000002",
+      "houseOrBuilding": "No. 12",
+      "street": "Peradeniya Road",
+      "city": "Kandy",
+      "district": "Kandy",
+      "postalCode": "20000",
+      "directions": "Blue gate, after the bakery",
+      "location": null
+     },
+     "accessInstructions": "Ring the bell at the blue gate.",
+     "attachments": [],
+     "cancellation": null,
+     "history": [
+      {
+       "from": null,
+       "to": "open",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:29:04.642Z"
+      },
+      {
+       "from": "open",
+       "to": "assigned",
+       "actorRole": "customer",
+       "note": "Offer selected",
+       "at": "2026-12-25T14:29:04.693Z"
+      }
+     ],
+     "expiresAt": "2027-01-01T14:29:04.641Z",
+     "selectedTechnicianId": "s0sRYxOQwCb4h47HeHHEigcDbB6p",
+     "canCancel": true
+    },
+    "updates": [
+     {
+      "id": "h35FdElnfPTRsODCr5Q0",
+      "type": "completion_requested",
+      "title": "Is your job finished?",
+      "body": "Bathroom tap drips all night: the technician says the work is done. Confirm it, or report a problem.",
+      "link": "/customer/bookings/Zu4dsjPDtAUMZkcp2oXT",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.903Z"
+     },
+     {
+      "id": "mj64YvAQVpYBqoAb0Au2",
+      "type": "booking_status",
+      "title": "Work has started",
+      "body": "Bathroom tap drips all night",
+      "link": "/customer/bookings/Zu4dsjPDtAUMZkcp2oXT",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.832Z"
+     },
+     {
+      "id": "uJqSCE4zZsrnFgNljfnx",
+      "type": "quotation_received",
+      "title": "Your quotation is ready to approve",
+      "body": "Bathroom tap drips all night: LKR 8,500",
+      "link": "/customer/bookings/Zu4dsjPDtAUMZkcp2oXT",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.761Z"
+     },
+     {
+      "id": "w8BZwnYdwakxnBmikXZx",
+      "type": "booking_status",
+      "title": "Your technician has arrived",
+      "body": "Bathroom tap drips all night",
+      "link": "/customer/bookings/Zu4dsjPDtAUMZkcp2oXT",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.738Z"
+     },
+     {
+      "id": "ufJrZXpkDbX99JZCRqxO",
+      "type": "booking_status",
+      "title": "Your technician is on the way",
+      "body": "Bathroom tap drips all night",
+      "link": "/customer/bookings/Zu4dsjPDtAUMZkcp2oXT",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.715Z"
+     },
+     {
+      "id": "iMi4MFC7D0CHnKpjKn6E",
+      "type": "visit_confirmed",
+      "title": "Your visit with Tharindu Jayasinghe is booked",
+      "body": "Bathroom tap drips all night — Dec 26, 2026, Morning (8am – 12pm). Visit fee LKR 1,500.",
+      "link": "/customer/bookings/Zu4dsjPDtAUMZkcp2oXT",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.693Z"
+     },
+     {
+      "id": "RlhSiUwelMOtkDap1VW2",
+      "type": "request_offer",
+      "title": "New visit offer",
+      "body": "Tharindu Jayasinghe offered to visit for LKR 1,500: Bathroom tap drips all night",
+      "link": "/customer/requests/EcHus3eNWg34u8pZ4sAH8SZO",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.667Z"
+     },
+     {
+      "id": "C6XjomX0clR6D3FMfLqv",
+      "type": "request_submitted",
+      "title": "We've received your request",
+      "body": "Bathroom tap drips all night: technicians who cover your area can now offer a visit.",
+      "link": "/customer/requests/EcHus3eNWg34u8pZ4sAH8SZO",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:04.642Z"
+     }
+    ],
+    "payment": {
+     "bookingId": "Zu4dsjPDtAUMZkcp2oXT",
+     "bookingStatus": "completed",
+     "environment": "test",
+     "status": "due",
+     "lines": [
+      {
+       "label": "Visit fee",
+       "amountLkr": 1500
+      },
+      {
+       "label": "Labour",
+       "amountLkr": 4500
+      },
+      {
+       "label": "Materials",
+       "amountLkr": 2500
+      }
+     ],
+     "totalLkr": 8500,
+     "paidOnlineLkr": 0,
+     "paidCashLkr": 0,
+     "refundedLkr": 0,
+     "chargedBackLkr": 0,
+     "balanceLkr": 8500,
+     "payable": {
+      "purpose": "final_balance",
+      "amountLkr": 8500
+     },
+     "online": {
+      "available": true,
+      "maxLkr": 50000
+     },
+     "needsEmail": false,
+     "pendingCash": null,
+     "openCheckout": null,
+     "canRequestRefund": false,
+     "refunds": [],
+     "ledger": [],
+     "settlement": null
+    },
+    "review": {
+     "review": {
+      "rating": 4,
+      "comment": "Good work, a little late.",
+      "status": "published",
+      "hiddenReason": null,
+      "createdAt": "2026-12-25T14:29:04.985Z",
+      "editableUntil": "2027-01-08T14:29:04.985Z",
+      "editsLeft": 2
+     },
+     "canReviewUntil": null
+    },
+    "cases": []
+   },
+   "customer/booking?id=oQnrRpL8oHt7HMHb5vib": {
+    "booking": {
+     "id": "oQnrRpL8oHt7HMHb5vib",
+     "requestId": "vdH_zAZlwclVJ0eOLp2nmZpE",
+     "mode": "urgent",
+     "status": "completed",
+     "title": "Toilet is overflowing",
+     "serviceName": "Blocked drain clearing",
+     "city": "Kandy",
+     "district": "Kandy",
+     "inspectionFeeLkr": 1200,
+     "agreedTotalLkr": 7400,
+     "createdAt": "2026-12-25T14:34:07.974Z",
+     "updatedAt": "2026-12-25T14:42:42.297Z",
+     "customerId": "kajN8amtCHkc6TP2vRDBMrcCB4wb",
+     "technicianId": "VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+     "etaMinutes": 60,
+     "scheduledVisit": null,
+     "technicianMessage": null,
+     "visitConfirmedAt": "2026-12-25T14:41:29.635Z",
+     "enRouteAt": "2026-12-25T14:41:40.902Z",
+     "arrivedAt": "2026-12-25T14:41:45.121Z",
+     "confirmedAt": "2026-12-25T14:42:20.852Z",
+     "workStartedAt": "2026-12-25T14:42:23.038Z",
+     "completedAt": "2026-12-25T14:42:42.297Z",
+     "quotationCount": 1,
+     "acceptedQuotationId": "tMr7Uet7xQju__Yw1LvRFv7p",
+     "conversationId": "vdH_zAZlwclVJ0eOLp2nmZpE_VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+     "cancellation": null,
+     "payment": {
+      "status": "paid",
+      "visitFeeLkr": 1200,
+      "repairChargesLkr": 6200,
+      "totalDueLkr": 7400
+     },
+     "technician": {
+      "uid": "VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+      "displayName": "Priya Selvam",
+      "photoURL": null,
+      "phoneNumber": null,
+      "verified": true,
+      "approvedAt": "2026-12-25T14:29:03.928Z",
+      "yearsOfExperience": 8,
+      "skills": [
+       "PPR pipes",
+       "Water pumps",
+       "Bathroom fittings"
+      ],
+      "city": "Katugastota",
+      "district": "Kandy",
+      "ratingAverage": 4,
+      "ratingCount": 1,
+      "completedJobs": 2
+     },
+     "quotations": [
+      {
+       "id": "tMr7Uet7xQju__Yw1LvRFv7p",
+       "status": "accepted",
+       "version": 1,
+       "mode": "urgent",
+       "technicianId": "VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+       "inspectionFindings": "The drain is blocked where it leaves the bathroom. It needs clearing and one new trap.",
+       "lineItems": [
+        {
+         "kind": "labour",
+         "description": "Clear the drain",
+         "quantity": 1,
+         "unitPriceLkr": 4500,
+         "amountLkr": 4500
+        },
+        {
+         "kind": "materials",
+         "description": "New trap",
+         "quantity": 2,
+         "unitPriceLkr": 850,
+         "amountLkr": 1700
+        }
+       ],
+       "labourLkr": 4500,
+       "materialsLkr": 1700,
+       "additionalLkr": 0,
+       "inspectionFeeLkr": 1200,
+       "totalLkr": 7400,
+       "estimatedDurationHours": null,
+       "exclusions": null,
+       "assumptions": null,
+       "notes": null,
+       "revisionOfQuotationId": null,
+       "revisionReason": null,
+       "differences": null,
+       "decisionReason": null,
+       "createdAt": "2026-12-25T14:42:08.803Z",
+       "validUntil": "2027-01-01T14:42:08.800Z",
+       "decidedAt": "2026-12-25T14:42:20.852Z",
+       "acceptedAt": "2026-12-25T14:42:20.852Z"
+      }
+     ],
+     "history": [
+      {
+       "from": null,
+       "to": "technician_assigned",
+       "actorRole": "technician",
+       "note": "Inspection fee LKR 1,200",
+       "at": "2026-12-25T14:34:07.974Z"
+      },
+      {
+       "from": "technician_assigned",
+       "to": "visit_scheduled",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:41:29.635Z"
+      },
+      {
+       "from": "visit_scheduled",
+       "to": "en_route",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:41:40.902Z"
+      },
+      {
+       "from": "en_route",
+       "to": "inspecting",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:41:45.121Z"
+      },
+      {
+       "from": "inspecting",
+       "to": "awaiting_customer_approval",
+       "actorRole": "technician",
+       "note": "Quotation v1: LKR 7,400",
+       "at": "2026-12-25T14:42:08.803Z"
+      },
+      {
+       "from": "awaiting_customer_approval",
+       "to": "confirmed",
+       "actorRole": "customer",
+       "note": "Approved LKR 7,400",
+       "at": "2026-12-25T14:42:20.852Z"
+      },
+      {
+       "from": "confirmed",
+       "to": "work_in_progress",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:42:23.038Z"
+      },
+      {
+       "from": "work_in_progress",
+       "to": "completion_requested",
+       "actorRole": "technician",
+       "note": "Agreed price LKR 7,400",
+       "at": "2026-12-25T14:42:38.571Z"
+      },
+      {
+       "from": "completion_requested",
+       "to": "completed",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:42:42.297Z"
+      }
+     ],
+     "reschedules": [],
+     "completions": [
+      {
+       "id": "3kQRaeh5ourr7aFu2TjiXta9",
+       "number": 1,
+       "status": "accepted",
+       "notes": "Cleared the drain and fitted a new trap. Tested it with ten flushes.",
+       "agreedTotalLkr": 7400,
+       "photos": [],
+       "requestedAt": "2026-12-25T14:42:38.571Z",
+       "decidedAt": "2026-12-25T14:42:42.297Z",
+       "decidedByRole": "customer",
+       "decisionNote": null
+      }
+     ],
+     "disputeCaseId": null,
+     "allowed": {
+      "steps": [],
+      "submitQuotation": false,
+      "quotationIsPriceChange": true,
+      "decideQuotationId": null,
+      "cancel": null,
+      "requestReschedule": false,
+      "respondRescheduleId": null,
+      "withdrawRescheduleId": null,
+      "requestCompletion": false,
+      "withdrawCompletionId": null,
+      "answerCompletionId": null,
+      "decideCompletion": false
+     },
+     "stage": {
+      "index": 8,
+      "count": 9,
+      "label": "Completed",
+      "next": "The job is complete. See Payment below for anything left to pay."
+     },
+     "stages": [
+      "Technician assigned",
+      "Visit confirmed",
+      "On the way",
+      "Inspection",
+      "Quotation",
+      "Job confirmed",
+      "Work in progress",
+      "Customer check",
+      "Completed"
+     ]
+    },
+    "request": {
+     "id": "vdH_zAZlwclVJ0eOLp2nmZpE",
+     "mode": "urgent",
+     "status": "assigned",
+     "title": "Toilet is overflowing",
+     "categoryName": "Plumbing",
+     "serviceName": "Blocked drain clearing",
+     "city": "Kandy",
+     "district": "Kandy",
+     "urgency": "emergency",
+     "preferredSchedule": {
+      "kind": "asap"
+     },
+     "attachmentCount": 0,
+     "bookingId": "oQnrRpL8oHt7HMHb5vib",
+     "bookingStatus": "completed",
+     "createdAt": "2026-12-25T14:29:06.610Z",
+     "categoryId": "plumbing",
+     "serviceId": "plumbing-drain-unblocking",
+     "subcategoryName": "Repairs",
+     "description": "Water collects under the kitchen sink within an hour. It started two days ago after the tap was changed.",
+     "measurements": null,
+     "siteConditions": null,
+     "address": {
+      "addressId": "QzB88kyWT1QVVQIEspLk",
+      "label": "Home",
+      "recipientName": "Dilini Fernando",
+      "contactNumber": "+94771000002",
+      "houseOrBuilding": "No. 12",
+      "street": "Peradeniya Road",
+      "city": "Kandy",
+      "district": "Kandy",
+      "postalCode": "20000",
+      "directions": "Blue gate, after the bakery",
+      "location": null
+     },
+     "accessInstructions": "Ring the bell at the blue gate.",
+     "attachments": [],
+     "cancellation": null,
+     "history": [
+      {
+       "from": null,
+       "to": "open",
+       "actorRole": "customer",
+       "note": null,
+       "at": "2026-12-25T14:29:06.610Z"
+      },
+      {
+       "from": "open",
+       "to": "assigned",
+       "actorRole": "technician",
+       "note": null,
+       "at": "2026-12-25T14:34:07.974Z"
+      }
+     ],
+     "expiresAt": "2026-12-26T14:29:06.609Z",
+     "selectedTechnicianId": "VQ5JOQnriHp3CfpGPdFvSnqsAFp0",
+     "canCancel": true
+    },
+    "updates": [
+     {
+      "id": "8vjriePFAR2yEzHpNb4v",
+      "type": "payment",
+      "title": "Did you pay LKR 7,400 in cash?",
+      "body": "Toilet is overflowing: your technician says you did. Please confirm.",
+      "link": "/customer/bookings/oQnrRpL8oHt7HMHb5vib",
+      "read": false,
+      "createdAt": "2026-12-25T14:43:02.022Z"
+     },
+     {
+      "id": "19XEKntb6s0hfWzJj0Mb",
+      "type": "completion_requested",
+      "title": "Is your job finished?",
+      "body": "Toilet is overflowing: the technician says the work is done. Confirm it, or report a problem.",
+      "link": "/customer/bookings/oQnrRpL8oHt7HMHb5vib",
+      "read": false,
+      "createdAt": "2026-12-25T14:42:38.571Z"
+     },
+     {
+      "id": "0GtkgEASrsJGQjmvAnZI",
+      "type": "booking_status",
+      "title": "Work has started",
+      "body": "Toilet is overflowing",
+      "link": "/customer/bookings/oQnrRpL8oHt7HMHb5vib",
+      "read": false,
+      "createdAt": "2026-12-25T14:42:23.038Z"
+     },
+     {
+      "id": "ku7wE63yhV9swAb5jBcB",
+      "type": "quotation_received",
+      "title": "Your quotation is ready to approve",
+      "body": "Toilet is overflowing: LKR 7,400",
+      "link": "/customer/bookings/oQnrRpL8oHt7HMHb5vib",
+      "read": false,
+      "createdAt": "2026-12-25T14:42:08.803Z"
+     },
+     {
+      "id": "V9KCPbFXUz9bQxhUW1Rk",
+      "type": "booking_status",
+      "title": "Your technician has arrived",
+      "body": "Toilet is overflowing",
+      "link": "/customer/bookings/oQnrRpL8oHt7HMHb5vib",
+      "read": false,
+      "createdAt": "2026-12-25T14:41:45.121Z"
+     },
+     {
+      "id": "yYeNlqlck75hjApxIxdi",
+      "type": "booking_status",
+      "title": "Your technician is on the way",
+      "body": "Toilet is overflowing",
+      "link": "/customer/bookings/oQnrRpL8oHt7HMHb5vib",
+      "read": false,
+      "createdAt": "2026-12-25T14:41:40.902Z"
+     },
+     {
+      "id": "AsRwFzyHY3dXhJKjZ9rG",
+      "type": "visit_confirmed",
+      "title": "Your visit is confirmed",
+      "body": "Toilet is overflowing: about 60 minutes away. Inspection fee LKR 1,200.",
+      "link": "/customer/bookings/oQnrRpL8oHt7HMHb5vib",
+      "read": false,
+      "createdAt": "2026-12-25T14:41:29.635Z"
+     },
+     {
+      "id": "CIjVGjCoT3RaQwJxoajC",
+      "type": "technician_accepted",
+      "title": "A technician accepted your request",
+      "body": "Priya Selvam can arrive in about 60 minutes. Confirm the visit to go ahead.",
+      "link": "/customer/bookings/oQnrRpL8oHt7HMHb5vib",
+      "read": false,
+      "createdAt": "2026-12-25T14:34:07.974Z"
+     },
+     {
+      "id": "6yVtpKwwllQlnfLEwtKZ",
+      "type": "request_submitted",
+      "title": "We've received your request",
+      "body": "Toilet is overflowing: verified technicians near you can now accept it.",
+      "link": "/customer/requests/vdH_zAZlwclVJ0eOLp2nmZpE",
+      "read": false,
+      "createdAt": "2026-12-25T14:29:06.610Z"
+     }
+    ],
+    "payment": {
+     "bookingId": "oQnrRpL8oHt7HMHb5vib",
+     "bookingStatus": "completed",
+     "environment": "test",
+     "status": "paid",
+     "lines": [
+      {
+       "label": "Inspection fee",
+       "amountLkr": 1200
+      },
+      {
+       "label": "Labour",
+       "amountLkr": 4500
+      },
+      {
+       "label": "Materials",
+       "amountLkr": 1700
+      }
+     ],
+     "totalLkr": 7400,
+     "paidOnlineLkr": 0,
+     "paidCashLkr": 7400,
+     "refundedLkr": 0,
+     "chargedBackLkr": 0,
+     "balanceLkr": 0,
+     "payable": null,
+     "online": {
+      "available": true,
+      "maxLkr": 50000
+     },
+     "needsEmail": false,
+     "pendingCash": null,
+     "openCheckout": null,
+     "canRequestRefund": false,
+     "refunds": [],
+     "ledger": [
+      {
+       "id": "cash_cc4563b4-e4a2-442d-b7ef-0487f4e60428",
+       "type": "cash_payment",
+       "amountLkr": 7400,
+       "effectLkr": 7400,
+       "environment": null,
+       "reference": null,
+       "note": "Reported by the technician and confirmed by the customer",
+       "at": "2026-12-25T14:43:13.611Z"
+      }
+     ],
+     "settlement": null
+    },
+    "review": {
+     "review": null,
+     "canReviewUntil": "2027-03-25T14:42:42.297Z"
+    },
+    "cases": []
+   }
+  }
+ }
+}
