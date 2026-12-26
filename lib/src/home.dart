@@ -203,33 +203,11 @@ class _Services extends StatelessWidget {
   Widget build(BuildContext context) => WithCatalogue(
         waiting: const SizedBox(height: 210),
         builder: (context, catalogue) {
-          final c = context.c;
           final all = catalogue.categories, shown = all.length > 8 ? all.take(7).toList() : all;
-          return LayoutBuilder(builder: (context, box) {
-            final columns = box.maxWidth > 520 ? 5 : 4, width = box.maxWidth / columns;
-            Widget tile(IconData icon, String label, VoidCallback onTap, {bool more = false}) => SizedBox(
-                  width: width,
-                  child: Semantics(
-                    button: true,
-                    child: InkWell(
-                      onTap: onTap,
-                      borderRadius: BorderRadius.circular(18),
-                      child: Padding(
-                        padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 3),
-                        child: Column(children: [
-                          Container(width: 62, height: 62, decoration: BoxDecoration(color: more ? c.muted : c.accent, shape: BoxShape.circle), child: Icon(icon, size: 25, color: more ? c.foreground : toneOf(context, Tone.brand).text)),
-                          const SizedBox(height: 7),
-                          Text(label, textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis, style: context.text.bodySmall!.copyWith(color: c.foreground, fontWeight: FontWeight.w500, fontSize: 12, height: 1.25)),
-                        ]),
-                      ),
-                    ),
-                  ),
-                );
-            return Wrap(children: [
-              for (final category in shown) tile(categoryIcon(category.maybe('icon')), context.t(category.str('name')), () => open(context, TechniciansScreen(categoryId: category.str('id')))),
-              if (all.length > shown.length) tile(LucideIcons.layoutGrid, context.t('More'), () => open(context, const ServicesScreen()), more: true),
-            ]);
-          });
+          return ServiceTiles([
+            for (final category in shown) (icon: categoryIcon(category.maybe('icon')), label: context.t(category.str('name')), onTap: () => open(context, TechniciansScreen(categoryId: category.str('id'))), quiet: false),
+            if (all.length > shown.length) (icon: LucideIcons.layoutGrid, label: context.t('More'), onTap: () => open(context, const ServicesScreen()), quiet: true),
+          ]);
         },
       );
 }

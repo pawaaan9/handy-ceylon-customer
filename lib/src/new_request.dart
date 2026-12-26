@@ -9,6 +9,9 @@ import 'request.dart';
 
 const _maxDaysAhead = 60;
 
+/// Work that is priced from its description, not from pictures; the same list as on the website, which decides.
+const _photoOptional = {'drivers'};
+
 /// Asking for a job in four short steps: the service, the problem, when and where, and a last look.
 class NewRequestScreen extends StatefulWidget {
   const NewRequestScreen({super.key, this.mode, this.categoryId, this.serviceId});
@@ -40,6 +43,7 @@ class _NewRequestScreenState extends State<NewRequestScreen> {
   bool _busy = false, _restored = false, _sent = false;
 
   String? get _mode => _v['mode'];
+  bool get _photoNeeded => _mode == 'quote_online' && !_photoOptional.contains(_v['categoryId']);
   String get _draftName => 'draft-${_app.backend.uid}';
 
   @override
@@ -152,7 +156,7 @@ class _NewRequestScreenState extends State<NewRequestScreen> {
       1 => {
           if (said('title').length < 5) 'title': t('Give the job a short title (at least 5 characters)'),
           if (said('description').length < 20) 'description': t('Describe the problem in at least 20 characters'),
-          if (_mode == 'quote_online' && _files.items.isEmpty) 'attachments': t('Quote Online needs at least one photo or video so technicians can price the job.'),
+          if (_photoNeeded && _files.items.isEmpty) 'attachments': t('Quote Online needs at least one photo or video so technicians can price the job.'),
         },
       2 => {
           if (_v['urgency'] == null) 'urgency': t('Choose how urgent this is'),
@@ -313,8 +317,12 @@ class _NewRequestScreenState extends State<NewRequestScreen> {
       HandyField(label: t('Describe the problem'), controller: _text['description']!, example: t("What's happening, when it started, what you've tried, and any brand or model details."), lines: 5, max: 2000, error: _errors['description'], onChanged: (_) => typed('description')),
       Labelled(
         label: t('Photos or videos'),
-        trailing: Text(t(online ? 'required' : 'optional'), style: context.text.bodySmall),
-        hint: t(online ? 'Technicians price the job from these, so show the whole area and any damage clearly.' : 'A quick photo helps the technician bring the right tools and parts.'),
+        trailing: Text(t(_photoNeeded ? 'required' : 'optional'), style: context.text.bodySmall),
+        hint: t(_photoOptional.contains(_v['categoryId'])
+            ? "You can add a photo of the vehicle, but you don't need one."
+            : online
+                ? 'Technicians price the job from these, so show the whole area and any damage clearly.'
+                : 'A quick photo helps the technician bring the right tools and parts.'),
         error: _errors['attachments'],
         child: UploadTiles(uploads: _files),
       ),
@@ -410,7 +418,9 @@ class _NewRequestScreenState extends State<NewRequestScreen> {
       Note(
         t(switch (_mode) {
           'urgent' => 'Technicians near you who are online see this at once. The first to accept shows you a fee and an arrival time, and you confirm before anyone sets off.',
-          'quote_online' => 'Technicians send you itemized quotations from your photos. You compare them and choose one.',
+          'quote_online' => _files.items.isEmpty
+              ? 'Technicians send you itemized quotations. You compare them and choose one.'
+              : 'Technicians send you itemized quotations from your photos. You compare them and choose one.',
           _ => 'Technicians offer you a visit fee and times. You choose one, and approve the repair price after the visit.',
         }),
         title: t('What happens next'),

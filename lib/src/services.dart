@@ -58,11 +58,9 @@ class _ServicesScreenState extends State<ServicesScreen> {
                   () => open(context, NewRequestScreen(categoryId: s.str('categoryId'), serviceId: s.str('id')), modal: true)),
             ),
           if (services.isNotEmpty && found.categories.isNotEmpty) SectionTitle(context.t('Categories'), top: 14),
-          for (final c in found.categories)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 10),
-              child: _line(context, categoryIcon(c.maybe('icon')), context.t(c.str('name')), context.t(c.str('description')), () => open(context, TechniciansScreen(categoryId: c.str('id')))),
-            ),
+          ServiceTiles([
+            for (final c in found.categories) (icon: categoryIcon(c.maybe('icon')), label: context.t(c.str('name')), onTap: () => open(context, TechniciansScreen(categoryId: c.str('id'))), quiet: false),
+          ], whole: true),
         ]),
       ),
     ]);
@@ -78,4 +76,40 @@ class _ServicesScreenState extends State<ServicesScreen> {
           Icon(LucideIcons.chevronRight, size: 19, color: context.c.mutedForeground),
         ]),
       );
+}
+
+/// Round icons with a name below: a few in rows of four, or every service in rows of three with room for its whole name.
+class ServiceTiles extends StatelessWidget {
+  const ServiceTiles(this.tiles, {super.key, this.whole = false});
+  final bool whole;
+  final List<({IconData icon, String label, VoidCallback onTap, bool quiet})> tiles;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return LayoutBuilder(builder: (context, box) {
+      final columns = box.maxWidth > 520 ? 5 : whole ? 3 : 4, width = box.maxWidth / columns;
+      return Wrap(children: [
+        for (final tile in tiles)
+          SizedBox(
+            width: width,
+            child: Semantics(
+              button: true,
+              child: InkWell(
+                onTap: tile.onTap,
+                borderRadius: BorderRadius.circular(18),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 3),
+                  child: Column(children: [
+                    Container(width: 62, height: 62, decoration: BoxDecoration(color: tile.quiet ? c.muted : c.accent, shape: BoxShape.circle), child: Icon(tile.icon, size: 25, color: tile.quiet ? c.foreground : toneOf(context, Tone.brand).text)),
+                    const SizedBox(height: 7),
+                    Text(tile.label, textAlign: TextAlign.center, maxLines: whole ? 4 : 2, overflow: TextOverflow.ellipsis, style: context.text.bodySmall!.copyWith(color: c.foreground, fontWeight: FontWeight.w500, fontSize: 12, height: 1.25)),
+                  ]),
+                ),
+              ),
+            ),
+          ),
+      ]);
+    });
+  }
 }

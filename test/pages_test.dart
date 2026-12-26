@@ -235,6 +235,30 @@ void main() {
     expect(site.done, isEmpty);
   });
 
+  testWidgets('a driver can be asked for online without a photo, a repair cannot', (tester) async {
+    final site = _siteOf('nimal');
+    final catalogue = site.screens.child('catalogue')!;
+    catalogue['categories'] = [...catalogue.list('categories'), {'id': 'drivers', 'name': 'Drivers', 'description': '', 'icon': 'steering-wheel', 'keywords': <String>[], 'subcategories': <Json>[]}];
+    catalogue['services'] = [...catalogue.list('services'), {'id': 'drivers-private', 'categoryId': 'drivers', 'name': 'Private vehicle driver', 'description': '', 'requirements': <String>[]}];
+    await _open(tester, site);
+    Future<void> ask(String category, String service) async {
+      unawaited(open(_here(tester), NewRequestScreen(mode: 'quote_online', categoryId: category, serviceId: service), modal: true));
+      await _settle(tester);
+      await _tap(tester, 'Continue');
+      await tester.enterText(find.byType(TextField).at(0), 'Help for one day');
+      await tester.enterText(find.byType(TextField).at(1), 'Kandy and back on Saturday, leaving early.');
+      await _tap(tester, 'Continue');
+    }
+
+    await ask('drivers', 'drivers-private');
+    expect(find.text('When and where'), findsOneWidget);
+    Navigator.of(_here(tester)).pop();
+    await _settle(tester);
+    await ask('electrical', 'electrical-fault-finding');
+    expect(find.text('When and where'), findsNothing);
+    expect(find.text('Quote Online needs at least one photo or video so technicians can price the job.'), findsWidgets);
+  });
+
   testWidgets('signing in, and what happens without a connection', (tester) async {
     final site = _siteOf('nimal');
     await _open(tester, site, backend: StandInBackend());
